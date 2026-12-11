@@ -22,6 +22,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: ffmpeg for the audio pipeline tests
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - name: Build for /<repo>
         run: npm run build
         env:
