@@ -1,0 +1,2715 @@
+{
+ "generated": "2026-12-11",
+ "items": [
+  {
+   "item_id": "letter:2C81",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C83",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C85",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C87",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C89",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C8B",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C8D",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C8F",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C91",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C93",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C95",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C97",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C99",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C9B",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C9D",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2C9F",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CA1",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CA3",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CA5",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CA7",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CA9",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CAB",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CAD",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CAF",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:2CB1",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:03E3",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:03E5",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:03E7",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:03E9",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:03EB",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:03ED",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "letter:03EF",
+   "field": "sound",
+   "reason": "Greco-Bohairic sound value: no open source; pronunciation reviewer to supply (DECISIONS D-19)."
+  },
+  {
+   "item_id": "foundations-4",
+   "field": "explanation",
+   "reason": "TODO-SOURCE: how the jinkim changes syllables, from the pronunciation reviewer."
+  },
+  {
+   "item_id": "track:liturgy",
+   "field": "content",
+   "reason": "TODO-SOURCE: waits for Gabriel's reviewed Divine Liturgy edition."
+  },
+  {
+   "item_id": "pronunciation:rules",
+   "field": "rules",
+   "reason": "No approved Greco-Bohairic rules yet (BRIEF 5.1)."
+  },
+  {
+   "item_id": "transliteration:scheme",
+   "field": "scheme",
+   "reason": "TODO-SOURCE: no sourced Latin transliteration scheme; blocks exercise type 7 and transliteration search (DECISIONS D-27)."
+  },
+  {
+   "item_id": "liturgy:tag",
+   "field": "appears_in_liturgy",
+   "reason": "TODO-SOURCE: needs the reviewed liturgy text (BRIEF 3.7)."
+  },
+  {
+   "item_id": "vocab:ⲗⲁⲟⲥ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲯⲩⲭⲏ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲁϣⲁⲓ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲁⲣⲭⲱⲛ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲃⲱⲕ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲥⲱⲙⲁ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲙⲁⲑⲏⲧⲏⲥ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ϫⲣⲟϫ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲙⲃⲟⲛ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲇⲓⲁⲑⲏⲕⲏ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲡⲩⲗⲏ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ϧⲟⲙϧⲉⲙ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ϩⲓⲣⲏⲛⲏ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ϭⲁⲗⲟϫ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲉⲛⲧⲟⲗⲏ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "vocab:ⲉⲕⲕⲗⲏⲥⲓⲁ",
+   "field": "gap_sentence",
+   "reason": "No short sentence with this word standing alone; no fill-the-gap exercise."
+  },
+  {
+   "item_id": "cdo:C7603",
+   "field": "form",
+   "reason": "Form \"ϫⲓⲛϫⲱⲗˉ(ⲉⲃⲟⲗ)\" left out: character U+02C9 not allowed"
+  },
+  {
+   "item_id": "audio:all",
+   "field": "audio",
+   "reason": "No recordings yet (DECISIONS D-14)."
+  },
+  {
+   "item_id": "speaker:spk-archive-1",
+   "field": "consent",
+   "reason": "Consent, licence and credit name needed before any of this speaker's clips can reach learners (BRIEF 5.3)."
+  },
+  {
+   "item_id": "tasbeha:17",
+   "field": "text",
+   "reason": "Coptic title spelled differently from the text"
+  },
+  {
+   "item_id": "tasbeha:32",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:43",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:51",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:54",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:56",
+   "field": "text",
+   "reason": "only 18% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:59",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:61",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:79",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:84",
+   "field": "text",
+   "reason": "only 11% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:85",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:105",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:114",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:133",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:147",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:149",
+   "field": "text",
+   "reason": "only 32% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:154",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:157",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:158",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:161",
+   "field": "text",
+   "reason": "only 39% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:162",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic; only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:167",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:173",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:176",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:177",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:180",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:182",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:205",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:210",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:230",
+   "field": "text",
+   "reason": "only 25% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:237",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:249",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:258",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:260",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:262",
+   "field": "text",
+   "reason": "6 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:268",
+   "field": "text",
+   "reason": "only 35% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:277",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:284",
+   "field": "text",
+   "reason": "only 39% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:288",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:294",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:304",
+   "field": "text",
+   "reason": "only 42% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:315",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:316",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:317",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:325",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:331",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:337",
+   "field": "text",
+   "reason": "only 29% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:338",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:339",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:340",
+   "field": "text",
+   "reason": "only 25% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:360",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic; only 50% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:363",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:369",
+   "field": "text",
+   "reason": "only 17% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:370",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:372",
+   "field": "text",
+   "reason": "only 31% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:373",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:405",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:406",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:426",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:435",
+   "field": "text",
+   "reason": "3 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:450",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:465",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:468",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:477",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:480",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:485",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:507",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:509",
+   "field": "text",
+   "reason": "only 36% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:511",
+   "field": "text",
+   "reason": "only 39% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:513",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:515",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:517",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:519",
+   "field": "text",
+   "reason": "only 31% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:521",
+   "field": "text",
+   "reason": "only 41% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:524",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:532",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:533",
+   "field": "text",
+   "reason": "only 42% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:539",
+   "field": "text",
+   "reason": "10 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:540",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:542",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:543",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:548",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:554",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:555",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:556",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:559",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:560",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:562",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:566",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:567",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:568",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:569",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:573",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:574",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:576",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:579",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:580",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:582",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:585",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:586",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:588",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:591",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:593",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:632",
+   "field": "text",
+   "reason": "only 25% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:657",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:663",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:674",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:682",
+   "field": "text",
+   "reason": "4 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:689",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:690",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 37% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:691",
+   "field": "text",
+   "reason": "only 16% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:693",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:696",
+   "field": "text",
+   "reason": "only 42% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:699",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling; Coptic title spelled differently from the text"
+  },
+  {
+   "item_id": "tasbeha:700",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:702",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:703",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:722",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:724",
+   "field": "text",
+   "reason": "4 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:728",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:797",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 42% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:810",
+   "field": "text",
+   "reason": "10 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:815",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:816",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:848",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:875",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:880",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:881",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:882",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:883",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:930",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:931",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:933",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:935",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:936",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:937",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:938",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:946",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:951",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:960",
+   "field": "text",
+   "reason": "only 38% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:963",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:964",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:978",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:983",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:986",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1004",
+   "field": "text",
+   "reason": "only 22% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1008",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1011",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1030",
+   "field": "text",
+   "reason": "only 35% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1033",
+   "field": "text",
+   "reason": "only 37% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1034",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1044",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1045",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1047",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1048",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1050",
+   "field": "text",
+   "reason": "3 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1052",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1054",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1058",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1061",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1062",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1063",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1065",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1067",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1088",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1089",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1090",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1095",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1096",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1142",
+   "field": "text",
+   "reason": "Coptic title spelled differently from the text"
+  },
+  {
+   "item_id": "tasbeha:1152",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1159",
+   "field": "text",
+   "reason": "only 31% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1179",
+   "field": "text",
+   "reason": "only 50% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1182",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1190",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1191",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1194",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1199",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1202",
+   "field": "text",
+   "reason": "only 23% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1203",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1219",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1220",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1221",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1232",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1233",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1261",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1263",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1264",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1265",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1266",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1267",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1268",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1276",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1277",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1294",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1326",
+   "field": "text",
+   "reason": "only 31% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1332",
+   "field": "text",
+   "reason": "only 41% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1339",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1341",
+   "field": "text",
+   "reason": "only 38% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1342",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; Coptic title has characters outside Bohairic Coptic; only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1346",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1347",
+   "field": "text",
+   "reason": "only 29% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1388",
+   "field": "text",
+   "reason": "only 5% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1395",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1396",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; Coptic title has characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1397",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1402",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1403",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1404",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1419",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1424",
+   "field": "text",
+   "reason": "only 20% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1428",
+   "field": "text",
+   "reason": "only 41% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1434",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1439",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1445",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1451",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1454",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1459",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1463",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 13% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1505",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1507",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1508",
+   "field": "text",
+   "reason": "only 28% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1509",
+   "field": "text",
+   "reason": "only 22% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1510",
+   "field": "text",
+   "reason": "only 27% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1511",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1512",
+   "field": "text",
+   "reason": "only 14% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1517",
+   "field": "text",
+   "reason": "only 22% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1518",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1519",
+   "field": "text",
+   "reason": "3 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1521",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1522",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1526",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1527",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1528",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1529",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1532",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1533",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1534",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1536",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1537",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1540",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1541",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1542",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1543",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1548",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1550",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 44% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1558",
+   "field": "text",
+   "reason": "only 17% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1559",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1560",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1562",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1563",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1566",
+   "field": "text",
+   "reason": "only 20% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1567",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1568",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1569",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1570",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1573",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1575",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1578",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1581",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1582",
+   "field": "text",
+   "reason": "only 27% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1583",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1584",
+   "field": "text",
+   "reason": "only 38% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1585",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1586",
+   "field": "text",
+   "reason": "only 42% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1587",
+   "field": "text",
+   "reason": "only 38% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1588",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1591",
+   "field": "text",
+   "reason": "only 22% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1592",
+   "field": "text",
+   "reason": "only 42% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1593",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1594",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1595",
+   "field": "text",
+   "reason": "only 20% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1598",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1599",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1600",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1601",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1603",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1605",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1606",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1607",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1608",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1609",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1611",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1622",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1623",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1628",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1630",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1631",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1632",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1634",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1636",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1646",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1648",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1650",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1656",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1678",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1681",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1692",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1703",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1710",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1712",
+   "field": "text",
+   "reason": "only 25% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1726",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1727",
+   "field": "text",
+   "reason": "only 22% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1728",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 42% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1745",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1755",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1756",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1759",
+   "field": "text",
+   "reason": "only 34% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1767",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1783",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1785",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:1789",
+   "field": "text",
+   "reason": "3 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1797",
+   "field": "text",
+   "reason": "29 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1798",
+   "field": "text",
+   "reason": "22 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1799",
+   "field": "text",
+   "reason": "11 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1800",
+   "field": "text",
+   "reason": "14 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1801",
+   "field": "text",
+   "reason": "17 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1802",
+   "field": "text",
+   "reason": "17 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1803",
+   "field": "text",
+   "reason": "13 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1804",
+   "field": "text",
+   "reason": "21 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1805",
+   "field": "text",
+   "reason": "11 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1806",
+   "field": "text",
+   "reason": "19 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1807",
+   "field": "text",
+   "reason": "18 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1808",
+   "field": "text",
+   "reason": "18 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1809",
+   "field": "text",
+   "reason": "20 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1810",
+   "field": "text",
+   "reason": "8 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1811",
+   "field": "text",
+   "reason": "21 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1812",
+   "field": "text",
+   "reason": "18 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1813",
+   "field": "text",
+   "reason": "24 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1814",
+   "field": "text",
+   "reason": "21 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1815",
+   "field": "text",
+   "reason": "15 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1816",
+   "field": "text",
+   "reason": "27 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1817",
+   "field": "text",
+   "reason": "21 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1837",
+   "field": "text",
+   "reason": "only 42% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1852",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1867",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1869",
+   "field": "text",
+   "reason": "only 37% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1876",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1880",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1890",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1903",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1910",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1915",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1916",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1917",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1918",
+   "field": "text",
+   "reason": "only 21% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1919",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1920",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1922",
+   "field": "text",
+   "reason": "only 20% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1923",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1924",
+   "field": "text",
+   "reason": "only 20% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1928",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1937",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1947",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1948",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1952",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1958",
+   "field": "text",
+   "reason": "only 36% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1961",
+   "field": "text",
+   "reason": "Coptic title spelled differently from the text"
+  },
+  {
+   "item_id": "tasbeha:1966",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1968",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:1969",
+   "field": "text",
+   "reason": "only 14% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1974",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1976",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:1980",
+   "field": "text",
+   "reason": "3 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2029",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2030",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2031",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2032",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2033",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2034",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2044",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2049",
+   "field": "text",
+   "reason": "only 29% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2060",
+   "field": "text",
+   "reason": "only 39% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2064",
+   "field": "text",
+   "reason": "only 38% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2072",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2073",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2074",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2075",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2076",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2077",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2079",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2170",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2172",
+   "field": "text",
+   "reason": "only 28% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2177",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2178",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2179",
+   "field": "text",
+   "reason": "only 35% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2180",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2181",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2182",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2183",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2185",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2189",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2207",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2209",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2233",
+   "field": "text",
+   "reason": "only 38% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2234",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2236",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2241",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2246",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2265",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2281",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2305",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2332",
+   "field": "text",
+   "reason": "6 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2333",
+   "field": "text",
+   "reason": "6 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2364",
+   "field": "text",
+   "reason": "only 29% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2366",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2367",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2372",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2377",
+   "field": "text",
+   "reason": "only 37% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2388",
+   "field": "text",
+   "reason": "only 42% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2395",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2415",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2426",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2448",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2459",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2469",
+   "field": "text",
+   "reason": "only 36% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2478",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2482",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2484",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2486",
+   "field": "text",
+   "reason": "only 27% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2498",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2534",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2535",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2537",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2539",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2541",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2542",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2552",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2557",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2571",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2572",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2575",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2578",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2582",
+   "field": "text",
+   "reason": "only 30% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2585",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2586",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2589",
+   "field": "text",
+   "reason": "only 43% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2591",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2593",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2594",
+   "field": "text",
+   "reason": "only 20% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2599",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2614",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2616",
+   "field": "text",
+   "reason": "only 25% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2617",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2619",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2622",
+   "field": "text",
+   "reason": "only 25% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2623",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2625",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2627",
+   "field": "text",
+   "reason": "only 40% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2635",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2636",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2639",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2640",
+   "field": "text",
+   "reason": "only 14% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2645",
+   "field": "text",
+   "reason": "5 line(s) with characters outside Bohairic Coptic; only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2648",
+   "field": "text",
+   "reason": "only 46% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2649",
+   "field": "text",
+   "reason": "3 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2650",
+   "field": "text",
+   "reason": "some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2654",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2655",
+   "field": "text",
+   "reason": "only 48% of words found in the Bohairic sources: check dialect and spelling; some lines have no English"
+  },
+  {
+   "item_id": "tasbeha:2658",
+   "field": "text",
+   "reason": "2 line(s) with characters outside Bohairic Coptic; only 41% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2659",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "tasbeha:2662",
+   "field": "text",
+   "reason": "7 line(s) with characters outside Bohairic Coptic; only 41% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2668",
+   "field": "text",
+   "reason": "only 38% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2670",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2671",
+   "field": "text",
+   "reason": "only 23% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2672",
+   "field": "text",
+   "reason": "only 49% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2673",
+   "field": "text",
+   "reason": "only 29% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2675",
+   "field": "text",
+   "reason": "only 21% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2676",
+   "field": "text",
+   "reason": "only 28% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2677",
+   "field": "text",
+   "reason": "only 25% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2678",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic; only 31% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2682",
+   "field": "text",
+   "reason": "only 17% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2684",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2685",
+   "field": "text",
+   "reason": "only 21% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2686",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2687",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2690",
+   "field": "text",
+   "reason": "only 14% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2707",
+   "field": "text",
+   "reason": "only 33% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2708",
+   "field": "text",
+   "reason": "only 0% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2709",
+   "field": "text",
+   "reason": "only 47% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2721",
+   "field": "text",
+   "reason": "only 44% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2724",
+   "field": "text",
+   "reason": "only 27% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2725",
+   "field": "text",
+   "reason": "only 45% of words found in the Bohairic sources: check dialect and spelling"
+  },
+  {
+   "item_id": "tasbeha:2727",
+   "field": "text",
+   "reason": "1 line(s) with characters outside Bohairic Coptic"
+  },
+  {
+   "item_id": "conversation:readings",
+   "field": "read",
+   "reason": "The readings in English letters come from tasbeha.org and wait for the pronunciation reviewer (DECISIONS D-48)."
+  },
+  {
+   "item_id": "liturgy:edition",
+   "field": "text",
+   "reason": "TODO-SOURCE: the Liturgy track waits for Gabriel's reviewed edition (BRIEF 3.7); import with npm run liturgy:import."
+  }
+ ]
+}

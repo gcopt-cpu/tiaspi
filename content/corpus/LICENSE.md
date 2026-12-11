@@ -1,0 +1,1 @@
+The data in this folder is derived from the Coptic Scriptorium Bohairic corpora (https://github.com/CopticScriptorium/corpora), licensed CC BY 4.0. Digital Bohairic text from Hany N. Takla and the Marcion Project. Annotation by Coptic Scriptorium (Nina Speranskaja, Nicholas Wagner, Amir Zeldes).

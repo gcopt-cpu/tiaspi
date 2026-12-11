@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+/*
+ * Tiaspi design tokens (BRIEF.md section 10). Direction A "Rubric" (DECISIONS D-25): a well-set
+ * liturgy book. Literata for reading, Source Sans 3 for small labels, rubric red for headings.
+ * No default Tailwind palette is used; utilities read these variables.
+ */
+
+:root {
+  --paper: #f6f1e7;
+  --paper-2: #efe7d8;
+  --ink: #261d16;
+  --ink-2: #5a4a3c;
+  --rubric: #9a2617;
+  --rule: #d6c9b2;
+  --gold: #8a6a1c;
+  --ok: #2f5d34;
+  --font-latin: "Literata", Georgia, serif;
+  --font-label: "Source Sans 3", "Literata", sans-serif;
+  --font-coptic: "Noto Sans Coptic", "FreeSerif", serif;
+  --radius: 2px;
+  --control-bg: transparent;
+  --control-ink: var(--ink);
+  --control-border: var(--ink);
+  --measure: 40rem;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1d1712;
+    --paper-2: #271f18;
+    --ink: #ece2d0;
+    --ink-2: #bcae99;
+    --rubric: #e98a72;
+    --rule: #43372c;
+    --gold: #d9b45a;
+    --ok: #8fc18f;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-rubric: var(--rubric);
+  --color-rule: var(--rule);
+  --color-gold: var(--gold);
+  --color-ok: var(--ok);
+  --font-latin: var(--font-latin);
+  --font-label: var(--font-label);
+  --font-coptic: var(--font-coptic);
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+}
+body {
+  font-family: var(--font-latin);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Coptic is the hero: never fake-bold, never clip marks (BRIEF 4.3, 10.2) */
+[lang="cop"] {
+  font-family: var(--font-coptic);
+  font-synthesis: none;
+  font-weight: 400;
+  line-height: 1.7;
+  padding-block: 0.08em;
+}
+.cop-hero {
+  font-size: clamp(3.25rem, 15vw, 5.5rem);
+  line-height: 1.6;
+}
+.cop-lesson {
+  font-size: max(1.75rem, 28px);
+  line-height: 1.7;
+}
+
+.label {
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+
+.rubric {
+  color: var(--rubric);
+}
+
+.rule-b {
+  border-bottom: 1px solid var(--rule);
+}
+
+/* Controls */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.5rem 1.25rem;
+  border: 1.5px solid var(--control-border);
+  border-radius: var(--radius);
+  background: var(--control-bg);
+  color: var(--control-ink);
+  font-family: var(--font-label);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+.btn:hover {
+  border-color: var(--rubric);
+}
+.btn:disabled {
+  background: transparent;
+  color: var(--ink-2);
+  border-color: var(--rule);
+  cursor: not-allowed;
+}
+.btn-quiet {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--rule);
+}
+.choice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.75rem;
+  padding: 0.5rem 1rem;
+  border: 1.5px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  text-align: center;
+}
+.choice:hover {
+  border-color: var(--ink);
+}
+.choice[aria-pressed="true"] {
+  border-color: var(--rubric);
+  outline: 2px solid var(--rubric);
+  outline-offset: -4px;
+}
+.choice[data-result="right"] {
+  border-color: var(--ok);
+  outline: 2px solid var(--ok);
+  outline-offset: -4px;
+}
+.choice[data-result="wrong"] {
+  border-color: var(--rubric);
+  text-decoration: line-through;
+  text-decoration-color: var(--rubric);
+}
+
+:focus-visible {
+  outline: 3px solid var(--rubric);
+  outline-offset: 2px;
+}
+
+.page {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding: 1.5rem 1.25rem 7rem;
+}
+@media (min-width: 900px) {
+  .page {
+    padding-top: 3rem;
+  }
+}
+
+.preview-flag {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  color: var(--rubric);
+  border: 1px dashed var(--rubric);
+  padding: 0 0.35rem;
+  border-radius: var(--radius);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Keyboard */
+.kbd-key {
+  min-height: 2.9rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.kbd-key:active {
+  background: var(--paper-2);
+}
+
+/* Links */
+a { color: var(--rubric); text-underline-offset: 3px; }
+.ornament { opacity: 0.7; }
+
+/* Lesson answer bar sits above the home indicator on phones */
+.answer-bar { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+
+/* follow-along: the word being said (BRIEF 5.3) */
+.follow-on {
+  color: var(--rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+/* links inside running text are underlined so they do not rely on colour alone (WCAG 1.4.1) */
+main p a:not(.btn) {
+  text-decoration: underline;
+}

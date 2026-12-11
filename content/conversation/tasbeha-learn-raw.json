@@ -1,0 +1,2360 @@
+{
+ "source_id": "src-tasbeha",
+ "base": "https://tasbeha.org/learn-coptic/",
+ "units": {
+  "1": "Unit 1: Read your first words",
+  "2": "Unit 2: How Coptic words work"
+ },
+ "lessons": [
+  {
+   "lesson": "1-1",
+   "url": "https://tasbeha.org/learn-coptic/1-1",
+   "title": "Meet Mina and Mary",
+   "subtitle": "Two people are introduced.",
+   "goal": "By the end: Read seven letters and six short words, and say who is who.",
+   "letters": [
+    {
+     "shape": "Ⲁ ⲁ",
+     "name": "Alpha",
+     "sound": "a as in father",
+     "when": ""
+    },
+    {
+     "shape": "Ⲉ ⲉ",
+     "name": "Ei",
+     "sound": "e as in pen",
+     "when": ""
+    },
+    {
+     "shape": "Ⲏ ⲏ",
+     "name": "Ita",
+     "sound": "ee as in see",
+     "when": ""
+    },
+    {
+     "shape": "Ⲓ ⲓ",
+     "name": "Yota",
+     "sound": "i as in ski",
+     "when": "and 1 other way: see the letters page"
+    },
+    {
+     "shape": "Ⲙ ⲙ",
+     "name": "Mi",
+     "sound": "m as in moon",
+     "when": ""
+    },
+    {
+     "shape": "Ⲛ ⲛ",
+     "name": "Ni",
+     "sound": "n as in net",
+     "when": ""
+    },
+    {
+     "shape": "Ⲣ ⲣ",
+     "name": "Ro",
+     "sound": "r as in rain",
+     "when": ""
+    }
+   ],
+   "learn": [
+    "Coptic is written left to right, like English. Each letter has one main sound, and you can read a Coptic word by sounding the letters one after another.",
+    "ⲏ sounds like the ee in see. ⲓ sounds almost the same, a little shorter: it is the i of ski. The other five sound as you would expect: a, e, m, n, r. A capital is only a bigger shape of the same letter: Ⲁ ⲁ.",
+    "ⲛⲉⲙ means and, or with. Put it between two names to say Mina and Mary."
+   ],
+   "words": [
+    {
+     "read": "ran",
+     "cop": "ⲣⲁⲛ",
+     "en": "name",
+     "note": ""
+    },
+    {
+     "read": "nem",
+     "cop": "ⲛⲉⲙ",
+     "en": "and, with",
+     "note": ""
+    },
+    {
+     "read": "nai",
+     "cop": "ⲛⲁⲓ",
+     "en": "these",
+     "note": ""
+    },
+    {
+     "read": "neei",
+     "cop": "ⲛⲏⲓ",
+     "en": "to me",
+     "note": ""
+    },
+    {
+     "read": "Meena",
+     "cop": "Ⲙⲏⲛⲁ",
+     "en": "Mina (a name)",
+     "note": ""
+    },
+    {
+     "read": "Maria",
+     "cop": "Ⲙⲁⲣⲓⲁ",
+     "en": "Mary (a name)",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Meena nem Maria",
+     "cop": "Ⲙⲏⲛⲁ ⲛⲉⲙ Ⲙⲁⲣⲓⲁ",
+     "en": "Mina and Mary",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": [
+    "In church. ⲛⲁⲓ ⲛⲏⲓ, \"have mercy on me\", is a line you will hear many times in the services. There ⲛⲁⲓ is a different word, \"mercy\", that happens to be spelled like ⲛⲁⲓ, \"these\"."
+   ]
+  },
+  {
+   "lesson": "1-2",
+   "url": "https://tasbeha.org/learn-coptic/1-2",
+   "title": "My family",
+   "subtitle": "You talk about your father, brother and sister.",
+   "goal": "By the end: Read five more letters and the words for father, brother, sister, I and we.",
+   "letters": [
+    {
+     "shape": "Ⲟ ⲟ",
+     "name": "O",
+     "sound": "o as in or",
+     "when": "and 3 other ways: see the letters page"
+    },
+    {
+     "shape": "Ⲱ ⲱ",
+     "name": "Omega",
+     "sound": "o as in hope",
+     "when": ""
+    },
+    {
+     "shape": "Ⲧ ⲧ",
+     "name": "Taf",
+     "sound": "t as in table",
+     "when": ""
+    },
+    {
+     "shape": "Ⲥ ⲥ",
+     "name": "Sima",
+     "sound": "s as in sun",
+     "when": ""
+    },
+    {
+     "shape": "Ⲕ ⲕ",
+     "name": "Kappa",
+     "sound": "k as in king",
+     "when": ""
+    }
+   ],
+   "learn": [
+    "ⲟ is a short o, as in or. ⲱ is a longer o, as in hope. ⲧ, ⲥ and ⲕ sound like t, s and k.",
+    "Say ⲥⲟⲛ like the English word sawn, not like son. In Coptic it means brother.",
+    "ⲁⲛⲟⲕ means I and ⲁⲛⲟⲛ means we. They differ only in the last letter.",
+    "ⲓⲱⲧ, father, is said yot: at the start of a word, before a vowel, ⲓ is y, as in yes. In the middle of a word it stays i, as in ⲡⲉⲕⲓⲱⲧ, pekiot, your father. Reading confirmed by the site owner, 7 Oct 2026."
+   ],
+   "words": [
+    {
+     "read": "yot",
+     "cop": "ⲓⲱⲧ",
+     "en": "father",
+     "note": ""
+    },
+    {
+     "read": "son",
+     "cop": "ⲥⲟⲛ",
+     "en": "brother",
+     "note": "Say it \"sawn\"."
+    },
+    {
+     "read": "soni",
+     "cop": "ⲥⲱⲛⲓ",
+     "en": "sister",
+     "note": ""
+    },
+    {
+     "read": "anok",
+     "cop": "ⲁⲛⲟⲕ",
+     "en": "I",
+     "note": "Church books often write it ⲁ̀ⲛⲟⲕ, with a small mark you meet in Lesson 1-6."
+    },
+    {
+     "read": "anon",
+     "cop": "ⲁⲛⲟⲛ",
+     "en": "we",
+     "note": "Church books often write it ⲁ̀ⲛⲟⲛ."
+    },
+    {
+     "read": "Mark",
+     "cop": "Ⲙⲁⲣⲕ",
+     "en": "Mark (a name)",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "son nem soni",
+     "cop": "ⲥⲟⲛ ⲛⲉⲙ ⲥⲱⲛⲓ",
+     "en": "brother and sister",
+     "note": ""
+    },
+    {
+     "read": "Mark nem Meena",
+     "cop": "Ⲙⲁⲣⲕ ⲛⲉⲙ Ⲙⲏⲛⲁ",
+     "en": "Mark and Mina",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "1-3",
+   "url": "https://tasbeha.org/learn-coptic/1-3",
+   "title": "Who is it?",
+   "subtitle": "You ask who someone's mother or father is.",
+   "goal": "By the end: Read three more letters and the two-letter sound ⲟⲩ, and ask \"Who is your father?\".",
+   "letters": [
+    {
+     "shape": "Ⲡ ⲡ",
+     "name": "Pi",
+     "sound": "p as in park",
+     "when": ""
+    },
+    {
+     "shape": "Ⲩ ⲩ",
+     "name": "Epsilon",
+     "sound": "i as in ski",
+     "when": "and 1 other way: see the letters page"
+    },
+    {
+     "shape": "Ⲗ ⲗ",
+     "name": "Lavla",
+     "sound": "l as in lamp",
+     "when": ""
+    },
+    {
+     "shape": "Ⲟⲩ ⲟⲩ",
+     "name": "O-ou",
+     "sound": "ou, ow as in soup",
+     "when": "ow before another vowel inside a word; o-w at the start of a word (ⲟⲩⲁⲓ o-wai)"
+    }
+   ],
+   "learn": [
+    "ⲟ and ⲩ side by side make one sound, ⲟⲩ, like the oo of soup. Before another vowel inside a word it is ow (ⲉⲑⲟⲩⲁⲃ, ethowab). At the start of a word it is a short o, with a slight w in ⲟⲩⲁⲓ (one), read o-wai, and in ⲟⲩⲟϩ (and), read o-woh.",
+    "On its own ⲩ sounds like the i of ski; after ⲁ, ⲉ or ⲏ it sounds like v. So ⲙⲁⲩ (mother) is read mav.",
+    "ⲡⲉ and ⲧⲉ are the little words that join two things, like is in English: use ⲡⲉ when the thing you are talking about is masculine and ⲧⲉ when it is feminine (ⲛⲉ for several things). ⲛⲓⲙ is who.",
+    "ⲡⲉⲕ- means your and is written joined to the front of a word: ⲡⲉⲕⲓⲱⲧ is your father. You will meet it again in Unit 2."
+   ],
+   "words": [
+    {
+     "read": "pe",
+     "cop": "ⲡⲉ",
+     "en": "is (for something masculine)",
+     "note": ""
+    },
+    {
+     "read": "te",
+     "cop": "ⲧⲉ",
+     "en": "is (for something feminine)",
+     "note": ""
+    },
+    {
+     "read": "ne",
+     "cop": "ⲛⲉ",
+     "en": "are (after a plural)",
+     "note": ""
+    },
+    {
+     "read": "nim",
+     "cop": "ⲛⲓⲙ",
+     "en": "who",
+     "note": ""
+    },
+    {
+     "read": "mav",
+     "cop": "ⲙⲁⲩ",
+     "en": "mother",
+     "note": ""
+    },
+    {
+     "read": "o-wai",
+     "cop": "ⲟⲩⲁⲓ",
+     "en": "one",
+     "note": ""
+    },
+    {
+     "read": "las",
+     "cop": "ⲗⲁⲥ",
+     "en": "tongue",
+     "note": ""
+    },
+    {
+     "read": "keli",
+     "cop": "ⲕⲉⲗⲓ",
+     "en": "knee",
+     "note": ""
+    },
+    {
+     "read": "soma",
+     "cop": "ⲥⲱⲙⲁ",
+     "en": "body",
+     "note": ""
+    },
+    {
+     "read": "pekiot",
+     "cop": "ⲡⲉⲕⲓⲱⲧ",
+     "en": "your father (to a man)",
+     "note": "To a woman it is ⲡⲉⲓⲱⲧ, to several people ⲡⲉⲧⲉⲛⲓⲱⲧ (lesson 2-3)."
+    },
+    {
+     "read": "tekmav",
+     "cop": "ⲧⲉⲕⲙⲁⲩ",
+     "en": "your mother (to a man)",
+     "note": ""
+    },
+    {
+     "read": "pekson",
+     "cop": "ⲡⲉⲕⲥⲟⲛ",
+     "en": "your brother (to a man)",
+     "note": ""
+    },
+    {
+     "read": "teksoni",
+     "cop": "ⲧⲉⲕⲥⲱⲛⲓ",
+     "en": "your sister (to a man)",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Nim pe pekiot",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲕⲓⲱⲧ",
+     "en": "Who is your father? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Nim te tekmav",
+     "cop": "Ⲛⲓⲙ ⲧⲉ ⲧⲉⲕⲙⲁⲩ",
+     "en": "Who is your mother? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Nim pe pekson",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲕⲥⲟⲛ",
+     "en": "Who is your brother? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Nim te teksoni",
+     "cop": "Ⲛⲓⲙ ⲧⲉ ⲧⲉⲕⲥⲱⲛⲓ",
+     "en": "Who is your sister? (to a man)",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "1-4",
+   "url": "https://tasbeha.org/learn-coptic/1-4",
+   "title": "What is your name?",
+   "subtitle": "You meet someone and ask and give names.",
+   "goal": "By the end: Read four more letters, ask \"What is your name?\" and answer.",
+   "letters": [
+    {
+     "shape": "Ϣ ϣ",
+     "name": "Shai",
+     "sound": "sh as in ship",
+     "when": ""
+    },
+    {
+     "shape": "Ϥ ϥ",
+     "name": "Fai",
+     "sound": "f as in fire",
+     "when": ""
+    },
+    {
+     "shape": "Ⲃ ⲃ",
+     "name": "Vita",
+     "sound": "v as in van",
+     "when": "and 1 other way: see the letters page"
+    },
+    {
+     "shape": "Ϩ ϩ",
+     "name": "Hori",
+     "sound": "h",
+     "when": ""
+    }
+   ],
+   "learn": [
+    "ϣ is sh as in ship. ϥ is f, and ϩ is a plain h.",
+    "ⲃ is v before a vowel, as in van (so ⲃⲁⲗ is val), and also v before a consonant, as the recordings have it. It is b at the end of a word, when doubled, or in a name.",
+    "There are two ways to ask a name, and you will hear both. The Bible says ⲛⲓⲙ, who: ⲛⲓⲙ ⲡⲉ ⲡⲉⲕⲣⲁⲛ is literally \"who is your name?\" Classes and church books say ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲁⲛ, \"what is your name?\" (ⲁϣ means which or what: the Bible has it as a plain what, in ⲁϣ ⲡⲉ ⲡⲉⲧⲉⲛⲃⲉⲭⲉ, what is your reward, Matthew 5:46, and ⲁϣ ⲡⲉ ⲡⲓⲙⲏⲓⲛⲓ, what is the sign, Matthew 24:3; what it does not have is ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲁⲛ, and the 1948 conversation book already asks a name that way). The word for what in the Bible is ⲟⲩ, as in ⲟⲩ ⲡⲉ ⲫⲁⲓ, what is this? In the grammars ⲛⲓⲙ asks about people, ⲟⲩ about things, and ⲁϣ about either. ⲡⲁ- is my, as ⲡⲉⲕ- is your, so ⲡⲁⲣⲁⲛ is my name and ⲡⲉⲕⲣⲁⲛ is your name."
+   ],
+   "words": [
+    {
+     "read": "ou",
+     "cop": "ⲟⲩ",
+     "en": "what",
+     "note": "What, in the Bible. A different word from ⲟⲩ, a (Lesson 2-1)."
+    },
+    {
+     "read": "ash",
+     "cop": "ⲁϣ",
+     "en": "which, what",
+     "note": "Which, what: the old grammars give both (Tattam, Stern, Mallon §102, Crum), and the Bible has ⲁϣ ⲡⲉ + a noun as a plain what is, as in Matthew 5:46 and 24:3. Classes and church books ask a name with it: ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲁⲛ. The Bible asks a name with ⲛⲓⲙ, and for a bare what is this it prefers ⲟⲩ."
+    },
+    {
+     "read": "paran",
+     "cop": "ⲡⲁⲣⲁⲛ",
+     "en": "my name",
+     "note": ""
+    },
+    {
+     "read": "pekran",
+     "cop": "ⲡⲉⲕⲣⲁⲛ",
+     "en": "your name (to a man)",
+     "note": ""
+    },
+    {
+     "read": "peran",
+     "cop": "ⲡⲉⲣⲁⲛ",
+     "en": "your name (to a woman)",
+     "note": "Not heard in a lesson book: it is built the way the grammar says (Mallon §74). Same pattern as ⲡⲉⲓⲱⲧ, your father to a woman, in lesson 2-3."
+    },
+    {
+     "read": "sheeri",
+     "cop": "ϣⲏⲣⲓ",
+     "en": "son",
+     "note": ""
+    },
+    {
+     "read": "sheri",
+     "cop": "ϣⲉⲣⲓ",
+     "en": "daughter",
+     "note": ""
+    },
+    {
+     "read": "heet",
+     "cop": "ϩⲏⲧ",
+     "en": "heart",
+     "note": ""
+    },
+    {
+     "read": "foi",
+     "cop": "ϥⲱⲓ",
+     "en": "hair",
+     "note": ""
+    },
+    {
+     "read": "val",
+     "cop": "ⲃⲁⲗ",
+     "en": "eye",
+     "note": ""
+    },
+    {
+     "read": "vaki",
+     "cop": "ⲃⲁⲕⲓ",
+     "en": "city",
+     "note": "A feminine word: ϯⲃⲁⲕⲓ, the city (Matthew 21:10); Crum marks it feminine."
+    },
+    {
+     "read": "Petros",
+     "cop": "Ⲡⲉⲧⲣⲟⲥ",
+     "en": "Peter (a name)",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Nim pe pekran",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲕⲣⲁⲛ",
+     "en": "What is your name? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Nim pe peran",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲣⲁⲛ",
+     "en": "What is your name? (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Ash pe pekran",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲁⲛ",
+     "en": "What is your name? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Ash pe peran",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲣⲁⲛ",
+     "en": "What is your name? (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Paran pe Petros",
+     "cop": "Ⲡⲁⲣⲁⲛ ⲡⲉ Ⲡⲉⲧⲣⲟⲥ",
+     "en": "My name is Peter.",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "1-5",
+   "url": "https://tasbeha.org/learn-coptic/1-5",
+   "title": "At home and at school",
+   "subtitle": "You name things you use every day.",
+   "goal": "By the end: Read four more letters and the names of a book, a pen, a table and a cup.",
+   "letters": [
+    {
+     "shape": "Ϫ ϫ",
+     "name": "Janja",
+     "sound": "j",
+     "when": "before ⲉ, ⲏ, ⲓ or ⲩ"
+    },
+    {
+     "shape": "Ϭ ϭ",
+     "name": "Chima",
+     "sound": "ch as in church",
+     "when": "in every word but one"
+    },
+    {
+     "shape": "Ⲍ ⲍ",
+     "name": "Zita",
+     "sound": "z as in zone",
+     "when": ""
+    },
+    {
+     "shape": "Ⲫ ⲫ",
+     "name": "Fi",
+     "sound": "f as in fire",
+     "when": ""
+    }
+   ],
+   "learn": [
+    "ϭ is ch as in church. ⲍ is z. ⲫ is f, just like ϥ.",
+    "ϫ is j (as in jam) before ⲉ, ⲏ, ⲓ or ⲩ, and a hard g (as in go) anywhere else. So ϫⲓϫ is jig and ϫⲱⲙ is gom.",
+    "A thing you can count takes ⲟⲩ before it to mean a or one: ⲟⲩϫⲱⲙ is a book."
+   ],
+   "words": [
+    {
+     "read": "gom",
+     "cop": "ϫⲱⲙ",
+     "en": "book",
+     "note": ""
+    },
+    {
+     "read": "jig",
+     "cop": "ϫⲓϫ",
+     "en": "hand",
+     "note": ""
+    },
+    {
+     "read": "chi",
+     "cop": "ϭⲓ",
+     "en": "take",
+     "note": ""
+    },
+    {
+     "read": "kash",
+     "cop": "ⲕⲁϣ",
+     "en": "pen",
+     "note": ""
+    },
+    {
+     "read": "trapeza",
+     "cop": "ⲧⲣⲁⲡⲉⲍⲁ",
+     "en": "table",
+     "note": "Church books often write it ⲧ̀ⲣⲁⲡⲉⲍⲁ."
+    },
+    {
+     "read": "afot",
+     "cop": "ⲁⲫⲟⲧ",
+     "en": "cup",
+     "note": ""
+    },
+    {
+     "read": "anzeeb",
+     "cop": "ⲁⲛⲍⲏⲃ",
+     "en": "school",
+     "note": ""
+    },
+    {
+     "read": "ougom",
+     "cop": "ⲟⲩϫⲱⲙ",
+     "en": "a book",
+     "note": ""
+    },
+    {
+     "read": "oukash",
+     "cop": "ⲟⲩⲕⲁϣ",
+     "en": "a pen",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "ougom nem oukash",
+     "cop": "ⲟⲩϫⲱⲙ ⲛⲉⲙ ⲟⲩⲕⲁϣ",
+     "en": "a book and a pen",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "1-6",
+   "url": "https://tasbeha.org/learn-coptic/1-6",
+   "title": "Today and tomorrow",
+   "subtitle": "You say when something happens.",
+   "goal": "By the end: Read the little mark above a letter, four more letters, and the words for today, tomorrow and yesterday.",
+   "letters": [
+    {
+     "shape": "Ⲑ ⲑ",
+     "name": "Thita",
+     "sound": "th as in think",
+     "when": "and 1 other way: see the letters page"
+    },
+    {
+     "shape": "Ⲇ ⲇ",
+     "name": "Delta",
+     "sound": "th as in then",
+     "when": "and 1 other way: see the letters page"
+    },
+    {
+     "shape": "Ϯ ϯ",
+     "name": "Ti",
+     "sound": "ti as in tea",
+     "when": ""
+    },
+    {
+     "shape": "Ϧ ϧ",
+     "name": "Khai",
+     "sound": "kh as in loch",
+     "when": ""
+    }
+   ],
+   "learn": [
+    "The small stroke above a letter is the jenkom. Over a consonant it adds a short e before the letter: ⲙ̀ is em and ⲛ̀ is en. Over a vowel it just marks a small pause before it.",
+    "ⲑ is th as in think (it is t after ⲥ or ϣ). ⲇ is th as in then, but d in a name. ϯ is ti, as in tea. ϧ is a rough kh, like the ch of loch.",
+    "ⲙ̀ⲫⲟⲟⲩ is today, ⲛ̀ⲣⲁⲥϯ is tomorrow and ⲛ̀ⲥⲁϥ is yesterday. ϧⲉⲛ means in.",
+    "ⲫⲁⲓ and ⲑⲁⲓ mean this when they stand alone: ⲫⲁⲓ for something masculine and ⲑⲁⲓ for something feminine. You will meet the forms that join to a word (ⲡⲁⲓ-, ⲧⲁⲓ-) in Unit 2."
+   ],
+   "words": [
+    {
+     "read": "emfoou",
+     "cop": "ⲙ̀ⲫⲟⲟⲩ",
+     "en": "today",
+     "note": ""
+    },
+    {
+     "read": "enrasti",
+     "cop": "ⲛ̀ⲣⲁⲥϯ",
+     "en": "tomorrow",
+     "note": ""
+    },
+    {
+     "read": "ensaf",
+     "cop": "ⲛ̀ⲥⲁϥ",
+     "en": "yesterday",
+     "note": ""
+    },
+    {
+     "read": "khen",
+     "cop": "ϧⲉⲛ",
+     "en": "in",
+     "note": ""
+    },
+    {
+     "read": "thai",
+     "cop": "ⲑⲁⲓ",
+     "en": "this (feminine, by itself)",
+     "note": "Used alone: ⲑⲁⲓ ⲧⲉ ϯⲧⲣⲁⲡⲉⲍⲁ, \"this is the table\"."
+    },
+    {
+     "read": "fai",
+     "cop": "ⲫⲁⲓ",
+     "en": "this (masculine, by itself)",
+     "note": "Used alone: ⲫⲁⲓ ⲡⲉ ⲡⲓϫⲱⲙ, \"this is the book\"."
+    },
+    {
+     "read": "etfe",
+     "cop": "ⲧ̀ⲫⲉ",
+     "en": "the sky",
+     "note": ""
+    },
+    {
+     "read": "Deena",
+     "cop": "Ⲇⲏⲛⲁ",
+     "en": "Dina (a name)",
+     "note": ""
+    },
+    {
+     "read": "Adam",
+     "cop": "Ⲁⲇⲁⲙ",
+     "en": "Adam (a name)",
+     "note": ""
+    },
+    {
+     "read": "Theodoros",
+     "cop": "Ⲑⲉⲟ̀ⲇⲱⲣⲟⲥ",
+     "en": "Theodore (a name)",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "emfoou nem rasti",
+     "cop": "ⲙ̀ⲫⲟⲟⲩ ⲛⲉⲙ ⲣⲁⲥϯ",
+     "en": "today and tomorrow",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": [
+    "In church. ϧⲉⲛ is in the first line of the Lord's Prayer: Ⲡⲉⲛⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ̀, \"Our Father who is in the heavens\". You already know every word in it except ⲉⲧ (who), ⲛⲓ (the) and ⲫⲏⲟⲩⲓ̀ (heavens)."
+   ]
+  },
+  {
+   "lesson": "1-7",
+   "url": "https://tasbeha.org/learn-coptic/1-7",
+   "title": "Greek letters and a first conversation",
+   "subtitle": "You meet Greek-origin words, then put everything together.",
+   "goal": "By the end: Read the last four letters, and read a short conversation on your own.",
+   "letters": [
+    {
+     "shape": "Ⲅ ⲅ",
+     "name": "Gamma",
+     "sound": "g as in go",
+     "when": "before ⲉ, ⲏ, ⲓ or ⲩ"
+    },
+    {
+     "shape": "Ⲝ ⲝ",
+     "name": "Eksi",
+     "sound": "ks as in books",
+     "when": ""
+    },
+    {
+     "shape": "Ⲭ ⲭ",
+     "name": "Ki",
+     "sound": "kh as in loch",
+     "when": "in a Greek word, and in Ⲙⲓⲭⲉⲟⲥ"
+    },
+    {
+     "shape": "Ⲯ ⲯ",
+     "name": "Epsi",
+     "sound": "ps as in lapse",
+     "when": ""
+    }
+   ],
+   "learn": [
+    "Coptic took many words from Greek, and these four letters mostly appear in them. ⲝ is ks as in books, ⲯ is ps as in lapse.",
+    "ⲅ is n before ⲅ, ⲕ, ⲭ or ⲝ (so ⲁⲅⲅⲉⲗⲟⲥ is angelos), g before ⲉ, ⲏ, ⲓ or ⲩ, and a rough gh otherwise.",
+    "ⲭ is k in a Coptic word (ⲭⲏⲙⲓ, Egypt, is keemi). In a Greek word it is kh, but sh before ⲉ, ⲏ, ⲓ or ⲩ: ⲭⲉⲣⲉ, hail, is shere.",
+    "That is all 31 letters of the alphabet. A 32nd sign, ⲋ, is only a numeral; it comes in Lesson 2-6. The conversation below uses only what you have learned."
+   ],
+   "words": [
+    {
+     "read": "kosmos",
+     "cop": "ⲕⲟⲥⲙⲟⲥ",
+     "en": "world",
+     "note": ""
+    },
+    {
+     "read": "angelos",
+     "cop": "ⲁⲅⲅⲉⲗⲟⲥ",
+     "en": "angel",
+     "note": ""
+    },
+    {
+     "read": "keemi",
+     "cop": "ⲭⲏⲙⲓ",
+     "en": "Egypt",
+     "note": ""
+    },
+    {
+     "read": "psalmos",
+     "cop": "ⲯⲁⲗⲙⲟⲥ",
+     "en": "psalm",
+     "note": ""
+    },
+    {
+     "read": "taksis",
+     "cop": "ⲧⲁⲝⲓⲥ",
+     "en": "order",
+     "note": ""
+    },
+    {
+     "read": "khora",
+     "cop": "ⲭⲱⲣⲁ",
+     "en": "country",
+     "note": ""
+    },
+    {
+     "read": "genos",
+     "cop": "ⲅⲉⲛⲟⲥ",
+     "en": "kind, race",
+     "note": ""
+    },
+    {
+     "read": "thoron",
+     "cop": "ⲇⲱⲣⲟⲛ",
+     "en": "gift",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Nim pe pekran",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲕⲣⲁⲛ",
+     "en": "What is your name? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Nim pe peran",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲣⲁⲛ",
+     "en": "What is your name? (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Ash pe pekran",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲁⲛ",
+     "en": "What is your name? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Ash pe peran",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲣⲁⲛ",
+     "en": "What is your name? (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Paran pe Meena",
+     "cop": "Ⲡⲁⲣⲁⲛ ⲡⲉ Ⲙⲏⲛⲁ",
+     "en": "My name is Mina.",
+     "note": ""
+    },
+    {
+     "read": "Nim pe pekiot",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲕⲓⲱⲧ",
+     "en": "Who is your father? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Nim pe peiot",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲓⲱⲧ",
+     "en": "Who is your father? (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Nim pe fai",
+     "cop": "Ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ",
+     "en": "Who is this?",
+     "note": ""
+    },
+    {
+     "read": "Fai pe Markos",
+     "cop": "Ⲫⲁⲓ ⲡⲉ Ⲙⲁⲣⲕⲟⲥ",
+     "en": "This is Mark.",
+     "note": ""
+    },
+    {
+     "read": "Ou pe fai",
+     "cop": "Ⲟⲩ ⲡⲉ ⲫⲁⲓ",
+     "en": "What is this?",
+     "note": ""
+    },
+    {
+     "read": "Ash pe fai",
+     "cop": "Ⲁϣ ⲡⲉ ⲫⲁⲓ",
+     "en": "What is this?",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "2-1",
+   "url": "https://tasbeha.org/learn-coptic/2-1",
+   "title": "The, a and some",
+   "subtitle": "You talk about a man, some men, a book and some books.",
+   "goal": "By the end: Use the three words for the, and ⲟⲩ and ϩⲁⲛ for a and some.",
+   "letters": [],
+   "learn": [
+    "Coptic has three words for the. ⲡⲓ goes with a masculine word, ϯ with a feminine word, and ⲛⲓ with plurals. They are written joined to the front of the word: ⲡⲓⲣⲱⲙⲓ is the man.",
+    "To say a or one, put ⲟⲩ in front: ⲟⲩⲣⲱⲙⲓ is a man. To say some, or just more than one, put ϩⲁⲛ in front: ϩⲁⲛⲣⲱⲙⲓ is men.",
+    "Every Coptic noun is masculine or feminine, and you learn the gender with the word. ⲣⲱⲙⲓ (man) is masculine."
+   ],
+   "words": [
+    {
+     "read": "pi",
+     "cop": "ⲡⲓ",
+     "en": "the (masculine)",
+     "note": ""
+    },
+    {
+     "read": "ti",
+     "cop": "ϯ",
+     "en": "the (feminine)",
+     "note": ""
+    },
+    {
+     "read": "ni",
+     "cop": "ⲛⲓ",
+     "en": "the (plural)",
+     "note": ""
+    },
+    {
+     "read": "ou",
+     "cop": "ⲟⲩ",
+     "en": "a, an",
+     "note": ""
+    },
+    {
+     "read": "han",
+     "cop": "ϩⲁⲛ",
+     "en": "some (plural)",
+     "note": ""
+    },
+    {
+     "read": "piromi",
+     "cop": "ⲡⲓⲣⲱⲙⲓ",
+     "en": "the man",
+     "note": ""
+    },
+    {
+     "read": "tieshimi",
+     "cop": "ϯⲥ̀ϩⲓⲙⲓ",
+     "en": "the woman",
+     "note": "The feminine of ⲡⲓⲣⲱⲙⲓ, the man."
+    },
+    {
+     "read": "niromi",
+     "cop": "ⲛⲓⲣⲱⲙⲓ",
+     "en": "the men",
+     "note": ""
+    },
+    {
+     "read": "nihiomi",
+     "cop": "ⲛⲓϩⲓⲟⲙⲓ",
+     "en": "the women",
+     "note": ""
+    },
+    {
+     "read": "ouromi",
+     "cop": "ⲟⲩⲣⲱⲙⲓ",
+     "en": "a man",
+     "note": ""
+    },
+    {
+     "read": "oueshimi",
+     "cop": "ⲟⲩⲥ̀ϩⲓⲙⲓ",
+     "en": "a woman",
+     "note": "The feminine of ⲟⲩⲣⲱⲙⲓ, a man. ⲥ̀ϩⲓⲙⲓ is also wife. The hymn books always put a jenkom on the ⲥ: ⲥ̀ϩⲓⲙⲓ, ϯⲥ̀ϩⲓⲙⲓ, ⲟⲩⲥ̀ϩⲓⲙⲓ, ⲛ̀ⲥ̀ϩⲓⲙⲓ (64 of 65 uses in the hymn texts, found 9 Oct 2026); some old grammars print it without."
+    },
+    {
+     "read": "hanromi",
+     "cop": "ϩⲁⲛⲣⲱⲙⲓ",
+     "en": "men",
+     "note": ""
+    },
+    {
+     "read": "hanhiomi",
+     "cop": "ϩⲁⲛϩⲓⲟⲙⲓ",
+     "en": "women",
+     "note": "The feminine of ϩⲁⲛⲣⲱⲙⲓ, men; with the the it is ⲛⲓϩⲓⲟⲙⲓ."
+    },
+    {
+     "read": "pigom",
+     "cop": "ⲡⲓϫⲱⲙ",
+     "en": "the book",
+     "note": ""
+    },
+    {
+     "read": "hangom",
+     "cop": "ϩⲁⲛϫⲱⲙ",
+     "en": "books",
+     "note": ""
+    },
+    {
+     "read": "hankash",
+     "cop": "ϩⲁⲛⲕⲁϣ",
+     "en": "pens",
+     "note": ""
+    },
+    {
+     "read": "pikahi",
+     "cop": "ⲡⲓⲕⲁϩⲓ",
+     "en": "the earth, the ground",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "niromi nem nihiomi",
+     "cop": "ⲛⲓⲣⲱⲙⲓ ⲛⲉⲙ ⲛⲓϩⲓⲟⲙⲓ",
+     "en": "the men and the women",
+     "note": ""
+    },
+    {
+     "read": "ougom nem hankash",
+     "cop": "ⲟⲩϫⲱⲙ ⲛⲉⲙ ϩⲁⲛⲕⲁϣ",
+     "en": "a book and some pens",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "2-2",
+   "url": "https://tasbeha.org/learn-coptic/2-2",
+   "title": "This and these",
+   "subtitle": "You point at things nearby.",
+   "goal": "By the end: Say this book, this table and these pens.",
+   "letters": [],
+   "learn": [
+    "To say this, Coptic has two sets of words. By itself, ⲫⲁⲓ means this for something masculine, ⲑⲁⲓ for something feminine, and ⲛⲁⲓ means these: ⲫⲁⲓ ⲡⲉ ⲡⲓϫⲱⲙ is this is the book.",
+    "Joined to a noun, the little pieces ⲡⲁⲓ-, ⲧⲁⲓ- and ⲛⲁⲓ- do the same job as the English word this before a noun: ⲡⲁⲓϫⲱⲙ is this book, ⲧⲁⲓⲧⲣⲁⲡⲉⲍⲁ is this table and ⲛⲁⲓⲕⲁϣ is these pens. They are written as one word with the noun.",
+    "When the thing named has ⲟⲩ, a or an, the joining word goes at the end: ⲫⲁⲓ ⲟⲩϫⲱⲙ ⲡⲉ, this is a book."
+   ],
+   "words": [
+    {
+     "read": "fai",
+     "cop": "ⲫⲁⲓ",
+     "en": "this (masculine, by itself)",
+     "note": ""
+    },
+    {
+     "read": "thai",
+     "cop": "ⲑⲁⲓ",
+     "en": "this (feminine, by itself)",
+     "note": ""
+    },
+    {
+     "read": "nai",
+     "cop": "ⲛⲁⲓ",
+     "en": "these",
+     "note": ""
+    },
+    {
+     "read": "pai",
+     "cop": "ⲡⲁⲓ-",
+     "en": "this (joined to a masculine noun)",
+     "note": ""
+    },
+    {
+     "read": "tai",
+     "cop": "ⲧⲁⲓ-",
+     "en": "this (joined to a feminine noun)",
+     "note": ""
+    },
+    {
+     "read": "paigom",
+     "cop": "ⲡⲁⲓϫⲱⲙ",
+     "en": "this book",
+     "note": ""
+    },
+    {
+     "read": "paikahi",
+     "cop": "ⲡⲁⲓⲕⲁϩⲓ",
+     "en": "this ground",
+     "note": ""
+    },
+    {
+     "read": "taitrapeza",
+     "cop": "ⲧⲁⲓⲧⲣⲁⲡⲉⲍⲁ",
+     "en": "this table",
+     "note": ""
+    },
+    {
+     "read": "naikash",
+     "cop": "ⲛⲁⲓⲕⲁϣ",
+     "en": "these pens",
+     "note": ""
+    },
+    {
+     "read": "naisheeri",
+     "cop": "ⲛⲁⲓϣⲏⲣⲓ",
+     "en": "these sons",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Fai pe pigom",
+     "cop": "Ⲫⲁⲓ ⲡⲉ ⲡⲓϫⲱⲙ",
+     "en": "This is the book.",
+     "note": ""
+    },
+    {
+     "read": "Thai te titrapeza",
+     "cop": "Ⲑⲁⲓ ⲧⲉ ϯⲧⲣⲁⲡⲉⲍⲁ",
+     "en": "This is the table.",
+     "note": ""
+    },
+    {
+     "read": "Fai ougom pe",
+     "cop": "Ⲫⲁⲓ ⲟⲩϫⲱⲙ ⲡⲉ",
+     "en": "This is a book.",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "2-3",
+   "url": "https://tasbeha.org/learn-coptic/2-3",
+   "title": "My, your, his and her",
+   "subtitle": "You say whose father or sister someone is.",
+   "goal": "By the end: Say my, your, his, her, our and their before father and sister.",
+   "letters": [],
+   "learn": [
+    "In Coptic, my, your and the others are joined to the front of the word. Look at the table: the same pieces work with every family word.",
+    "For my, ⲡⲁ- goes with a masculine word and ⲧⲁ- with a feminine word. For your (to a man), his, her and the rest, the piece is ⲡⲉⲕ-, ⲡⲉϥ-, ⲡⲉⲥ- for masculine words, and ⲧⲉⲕ-, ⲧⲉϥ-, ⲧⲉⲥ- for feminine ones. To a woman, your is ⲡⲉ- and ⲧⲉ-, and to several people ⲡⲉⲧⲉⲛ- and ⲧⲉⲧⲉⲛ-; the table has all three.",
+    "Look at ⲡⲉⲛⲓⲱⲧ, our father, in the table."
+   ],
+   "words": [
+    {
+     "read": "paiot",
+     "cop": "ⲡⲁⲓⲱⲧ",
+     "en": "my father",
+     "note": ""
+    },
+    {
+     "read": "peniot",
+     "cop": "ⲡⲉⲛⲓⲱⲧ",
+     "en": "our father",
+     "note": ""
+    },
+    {
+     "read": "pekiot",
+     "cop": "ⲡⲉⲕⲓⲱⲧ",
+     "en": "your father (to a man)",
+     "note": ""
+    },
+    {
+     "read": "peiot",
+     "cop": "ⲡⲉⲓⲱⲧ",
+     "en": "your father (to a woman)",
+     "note": "Easy to mix up with ⲡⲉ, is, in front of ⲓⲱⲧ; here ⲡⲉ- is a piece of the word."
+    },
+    {
+     "read": "peteniot",
+     "cop": "ⲡⲉⲧⲉⲛⲓⲱⲧ",
+     "en": "your father (to several people)",
+     "note": ""
+    },
+    {
+     "read": "pefiot",
+     "cop": "ⲡⲉϥⲓⲱⲧ",
+     "en": "his father",
+     "note": ""
+    },
+    {
+     "read": "pesiot",
+     "cop": "ⲡⲉⲥⲓⲱⲧ",
+     "en": "her father",
+     "note": ""
+    },
+    {
+     "read": "powiot",
+     "cop": "ⲡⲟⲩⲓⲱⲧ",
+     "en": "their father",
+     "note": ""
+    },
+    {
+     "read": "tasoni",
+     "cop": "ⲧⲁⲥⲱⲛⲓ",
+     "en": "my sister",
+     "note": ""
+    },
+    {
+     "read": "teksoni",
+     "cop": "ⲧⲉⲕⲥⲱⲛⲓ",
+     "en": "your sister (to a man)",
+     "note": ""
+    },
+    {
+     "read": "tesoni",
+     "cop": "ⲧⲉⲥⲱⲛⲓ",
+     "en": "your sister (to a woman)",
+     "note": "One ⲥ: ⲧⲉⲥⲱⲛⲓ is your sister; ⲧⲉⲥⲥⲱⲛⲓ, with two, is her sister."
+    },
+    {
+     "read": "tetensoni",
+     "cop": "ⲧⲉⲧⲉⲛⲥⲱⲛⲓ",
+     "en": "your sister (to several people)",
+     "note": ""
+    },
+    {
+     "read": "tefsoni",
+     "cop": "ⲧⲉϥⲥⲱⲛⲓ",
+     "en": "his sister",
+     "note": ""
+    },
+    {
+     "read": "tessoni",
+     "cop": "ⲧⲉⲥⲥⲱⲛⲓ",
+     "en": "her sister",
+     "note": ""
+    },
+    {
+     "read": "tousoni",
+     "cop": "ⲧⲟⲩⲥⲱⲛⲓ",
+     "en": "their sister",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Fai pe paiot",
+     "cop": "Ⲫⲁⲓ ⲡⲉ ⲡⲁⲓⲱⲧ",
+     "en": "This is my father.",
+     "note": ""
+    },
+    {
+     "read": "Thai te tasoni",
+     "cop": "Ⲑⲁⲓ ⲧⲉ ⲧⲁⲥⲱⲛⲓ",
+     "en": "This is my sister.",
+     "note": ""
+    }
+   ],
+   "tables": [
+    {
+     "caption": "Father (masculine) and sister (feminine)",
+     "cols": [
+      "",
+      "father",
+      "sister"
+     ],
+     "rows": [
+      {
+       "label": "my",
+       "cells": [
+        {
+         "read": "paiot",
+         "cop": "ⲡⲁⲓⲱⲧ"
+        },
+        {
+         "read": "tasoni",
+         "cop": "ⲧⲁⲥⲱⲛⲓ"
+        }
+       ]
+      },
+      {
+       "label": "our",
+       "cells": [
+        {
+         "read": "peniot",
+         "cop": "ⲡⲉⲛⲓⲱⲧ"
+        },
+        {
+         "read": "tensoni",
+         "cop": "ⲧⲉⲛⲥⲱⲛⲓ"
+        }
+       ]
+      },
+      {
+       "label": "your (to a man)",
+       "cells": [
+        {
+         "read": "pekiot",
+         "cop": "ⲡⲉⲕⲓⲱⲧ"
+        },
+        {
+         "read": "teksoni",
+         "cop": "ⲧⲉⲕⲥⲱⲛⲓ"
+        }
+       ]
+      },
+      {
+       "label": "your (to a woman)",
+       "cells": [
+        {
+         "read": "peiot",
+         "cop": "ⲡⲉⲓⲱⲧ"
+        },
+        {
+         "read": "tesoni",
+         "cop": "ⲧⲉⲥⲱⲛⲓ"
+        }
+       ]
+      },
+      {
+       "label": "your (to several)",
+       "cells": [
+        {
+         "read": "peteniot",
+         "cop": "ⲡⲉⲧⲉⲛⲓⲱⲧ"
+        },
+        {
+         "read": "tetensoni",
+         "cop": "ⲧⲉⲧⲉⲛⲥⲱⲛⲓ"
+        }
+       ]
+      },
+      {
+       "label": "his",
+       "cells": [
+        {
+         "read": "pefiot",
+         "cop": "ⲡⲉϥⲓⲱⲧ"
+        },
+        {
+         "read": "tefsoni",
+         "cop": "ⲧⲉϥⲥⲱⲛⲓ"
+        }
+       ]
+      },
+      {
+       "label": "her",
+       "cells": [
+        {
+         "read": "pesiot",
+         "cop": "ⲡⲉⲥⲓⲱⲧ"
+        },
+        {
+         "read": "tessoni",
+         "cop": "ⲧⲉⲥⲥⲱⲛⲓ"
+        }
+       ]
+      },
+      {
+       "label": "their",
+       "cells": [
+        {
+         "read": "powiot",
+         "cop": "ⲡⲟⲩⲓⲱⲧ"
+        },
+        {
+         "read": "tousoni",
+         "cop": "ⲧⲟⲩⲥⲱⲛⲓ"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "church": [
+    "In church. ⲡⲉⲛⲓⲱⲧ is the first word of the Lord's Prayer, Ⲡⲉⲛⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ, \"Our Father who is in the heavens\"."
+   ]
+  },
+  {
+   "lesson": "2-4",
+   "url": "https://tasbeha.org/learn-coptic/2-4",
+   "title": "Of: the book of my father",
+   "subtitle": "You say whose book or child something is.",
+   "goal": "By the end: Join two nouns with ⲛ̀ⲧⲉ, ⲛ̀ or ⲙ̀ to mean of.",
+   "letters": [],
+   "learn": [
+    "To say of, Coptic puts a small word between two nouns, and which word depends on the first noun. After a noun with ⲡⲓ, ϯ or ⲛⲓ it is usually ⲛ̀ⲧⲉ (ⲛ̀ or ⲙ̀ also occurs), and after ⲟⲩ or ϩⲁⲛ it is ⲛ̀ⲧⲉ when the second noun has its own the: ⲡⲓϫⲱⲙ ⲛ̀ⲧⲉ ⲡⲁⲓⲱⲧ is the book of my father, and ϯⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲧⲉ ⲛⲓⲫⲏⲟⲩⲓ̀ is the kingdom of the heavens.",
+    "After a noun with the short the (ⲡ̀, ⲧ̀, ⲫ̀, ⲑ̀) it is usually ⲛ̀ alone (ⲛ̀ⲧⲉ is also possible), and ⲛ̀ becomes ⲙ̀ before ⲃ ⲯ ⲫ ⲡ ⲙ: ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲇⲁⲩⲓⲇ is the son of David and ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ is the Son of God. After my, your or his it is ⲛ̀ⲧⲉ again: ⲡⲁⲥⲛⲟϥ ⲛ̀ⲧⲉ ϯⲇⲓⲁⲑⲏⲕⲏ is my blood of the covenant (Matthew 26:28). Between two names it is ⲛ̀ⲧⲉ.",
+    "This is the usual pattern of the Bohairic New Testament. Takla's course calls ⲛ̀ and ⲙ̀ the normal link and ⲛ̀ⲧⲉ the special one, yet writes both after ⲡⲓ. Some classroom books write ⲛ̀ⲧⲉ everywhere and call ⲛ̀ and ⲙ̀ short forms of it; you may meet that too.",
+    "For more than one, the first noun takes ⲛⲉⲛ- in front of it, and ⲙ̀ or ⲛ̀ follows as before: ⲛⲉⲛϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ is the sons of God. The New Testament has the same pattern in ⲛⲉⲛϣⲏⲣⲓ ⲙ̀ⲡⲓⲥ̀ⲗ, the sons of Israel (Acts 7:23). Younan, Takla, al-Maqari and the diocese course all teach ⲛⲉⲛϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ."
+   ],
+   "words": [
+    {
+     "read": "ente",
+     "cop": "ⲛ̀ⲧⲉ",
+     "en": "of (after ⲡⲓ, ϯ, ⲛⲓ, ⲟⲩ, ϩⲁⲛ, my, your, his, and between names)",
+     "note": ""
+    },
+    {
+     "read": "en",
+     "cop": "ⲛ̀",
+     "en": "of (after ⲡ̀, ⲧ̀, ⲫ̀, ⲑ̀)",
+     "note": ""
+    },
+    {
+     "read": "em",
+     "cop": "ⲙ̀",
+     "en": "of (the same, before ⲃ ⲯ ⲫ ⲡ ⲙ)",
+     "note": ""
+    },
+    {
+     "read": "timetouro",
+     "cop": "ϯⲙⲉⲧⲟⲩⲣⲟ",
+     "en": "the kingdom",
+     "note": ""
+    },
+    {
+     "read": "nifeeowi",
+     "cop": "ⲛⲓⲫⲏⲟⲩⲓ̀",
+     "en": "the heavens",
+     "note": ""
+    },
+    {
+     "read": "efnoti",
+     "cop": "ⲫ̀ⲛⲟⲩϯ",
+     "en": "God",
+     "note": "In church ⲛⲟⲩϯ is said noti."
+    },
+    {
+     "read": "David",
+     "cop": "Ⲇⲁⲩⲓⲇ",
+     "en": "David (a name)",
+     "note": ""
+    },
+    {
+     "read": "nen",
+     "cop": "ⲛⲉⲛ-",
+     "en": "the … of (before a plural noun, as in ⲛⲉⲛϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ)",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Pigom ente paiot",
+     "cop": "Ⲡⲓϫⲱⲙ ⲛ̀ⲧⲉ ⲡⲁⲓⲱⲧ",
+     "en": "the book of my father",
+     "note": ""
+    },
+    {
+     "read": "timetouro ente nifeeowi",
+     "cop": "ϯⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲧⲉ ⲛⲓⲫⲏⲟⲩⲓ̀",
+     "en": "the kingdom of the heavens",
+     "note": ""
+    },
+    {
+     "read": "epsheeri endavid",
+     "cop": "ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲇⲁⲩⲓⲇ",
+     "en": "the son of David",
+     "note": ""
+    },
+    {
+     "read": "Etsheri eneerodias",
+     "cop": "ⲧ̀ϣⲉⲣⲓ ⲛ̀Ⲏⲣⲱⲇⲓⲁⲥ",
+     "en": "the daughter of Herodias",
+     "note": ""
+    },
+    {
+     "read": "epsheeri emefnoti",
+     "cop": "ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ",
+     "en": "the Son of God",
+     "note": ""
+    },
+    {
+     "read": "nensheeri emefnoti",
+     "cop": "ⲛⲉⲛϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ",
+     "en": "the sons of God",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "2-5",
+   "url": "https://tasbeha.org/learn-coptic/2-5",
+   "title": "The body",
+   "subtitle": "You name parts of the body.",
+   "goal": "By the end: Say the eye, the hand, the heart and more, and say his eyes and her hands.",
+   "letters": [],
+   "learn": [
+    "Here each word comes with its the. Several take the short, jenkom form of the (ⲡ̀, ⲧ̀, ⲫ̀): ⲫ̀ⲃⲁⲗ is the eye, ⲧ̀ϫⲓϫ is the hand. Learn the whole word together with its the. These short forms are the weak the: it is used mostly for something general or one of a kind (ⲫ̀ⲛⲟⲩϯ, God; ⲧ̀ⲫⲉ, the sky), while ⲡⲓ and ϯ usually point to one particular thing; the two often overlap, and some words are written both ways (ⲡⲓⲕⲁϩⲓ and ⲡ̀ⲕⲁϩⲓ). The weak the is ⲫ̀ or ⲑ̀ before ⲃ ⲗ ⲙ ⲛ ⲣ (ⲫ̀ⲃⲁⲗ, ⲫ̀ⲗⲁⲥ, ⲑ̀ⲙⲁⲩ), usually before ⲓ (ⲫ̀ⲓⲱⲧ, the father), and sometimes before ⲟⲩ (ⲫ̀ⲟⲩⲱⲓⲛⲓ, the light, but ⲡ̀ⲟⲩⲣⲟ, the king). Before every other letter it is ⲡ̀ or ⲧ̀ (ⲡ̀ϩⲏⲧ, ⲧ̀ϫⲓϫ, ⲡ̀ⲱⲛϧ, life).",
+    "To say his eyes or her hands (several things), the pieces are different from the singular ones: ⲛⲁ- is my, ⲛⲉⲕ- is your (to a man), ⲛⲉ- is your (to a woman), ⲛⲉϥ- is his, ⲛⲉⲥ- is her, ⲛⲉⲛ- is our, ⲛⲉⲧⲉⲛ- is your (to several people) and ⲛⲟⲩ- is their. So ⲛⲉϥⲃⲁⲗ is his eyes. Careful: ⲛⲉⲛ- here is our (ⲛⲉⲛϫⲓϫ, our hands); in lesson 2-4 the same spelling ⲛⲉⲛ- was the plural of (ⲛⲉⲛϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ, the sons of God). They are two different uses of the same spelling."
+   ],
+   "words": [
+    {
+     "read": "efval",
+     "cop": "ⲫ̀ⲃⲁⲗ",
+     "en": "the eye",
+     "note": ""
+    },
+    {
+     "read": "efmashg",
+     "cop": "ⲫ̀ⲙⲁϣϫ",
+     "en": "the ear",
+     "note": ""
+    },
+    {
+     "read": "etjig",
+     "cop": "ⲧ̀ϫⲓϫ",
+     "en": "the hand",
+     "note": ""
+    },
+    {
+     "read": "eflas",
+     "cop": "ⲫ̀ⲗⲁⲥ",
+     "en": "the tongue",
+     "note": ""
+    },
+    {
+     "read": "epheet",
+     "cop": "ⲡ̀ϩⲏⲧ",
+     "en": "the heart",
+     "note": ""
+    },
+    {
+     "read": "epfoi",
+     "cop": "ⲡ̀ϥⲱⲓ",
+     "en": "the hair",
+     "note": ""
+    },
+    {
+     "read": "nefval",
+     "cop": "ⲛⲉϥⲃⲁⲗ",
+     "en": "his eyes",
+     "note": ""
+    },
+    {
+     "read": "nesval",
+     "cop": "ⲛⲉⲥⲃⲁⲗ",
+     "en": "her eyes",
+     "note": ""
+    },
+    {
+     "read": "nefjig",
+     "cop": "ⲛⲉϥϫⲓϫ",
+     "en": "his hands",
+     "note": ""
+    },
+    {
+     "read": "nesjig",
+     "cop": "ⲛⲉⲥϫⲓϫ",
+     "en": "her hands",
+     "note": ""
+    },
+    {
+     "read": "tefafe",
+     "cop": "ⲧⲉϥⲁ̀ⲫⲉ",
+     "en": "his head",
+     "note": ""
+    },
+    {
+     "read": "tesafe",
+     "cop": "ⲧⲉⲥⲁ̀ⲫⲉ",
+     "en": "her head",
+     "note": ""
+    },
+    {
+     "read": "tekafe",
+     "cop": "ⲧⲉⲕⲁ̀ⲫⲉ",
+     "en": "your head (to a man)",
+     "note": ""
+    }
+   ],
+   "phrases": [],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "2-6",
+   "url": "https://tasbeha.org/learn-coptic/2-6",
+   "title": "Counting to ten",
+   "subtitle": "You count people and things.",
+   "goal": "By the end: Say one to ten, read the Coptic numerals, count things with ⲛ̀ (masculine and feminine), and say first, second and third.",
+   "letters": [
+    {
+     "shape": "Ⲋ ⲋ",
+     "name": "Soou",
+     "sound": "so-ou",
+     "when": "only ever the number six, read as the number"
+    }
+   ],
+   "learn": [
+    "Coptic uses its letters as numerals, with a line drawn over them: ⲁ̅ is 1, ⲃ̅ is 2, ⲅ̅ is 3 and so on. ⲋ̅ is 6; it is a numeral only and is never part of an ordinary word.",
+    "To count things, say the number, then ⲛ̀, then the thing in its ordinary singular form: ϣⲟⲙⲧ ⲛ̀ϫⲱⲙ, three books, is literally \"three of book\". ⲛ̀ becomes ⲙ̀ before the lip letters ⲃ ⲯ ⲫ ⲡ ⲙ. The Bohairic New Testament does this for every number from 3 up, for example ⲍ̅ ⲛ̀ⲥⲟⲛ, seven brothers (Mark 12:20).",
+    "Two is the exception: it comes after the noun, as ⲥ̀ⲛⲁⲩ after a masculine noun and ⲥ̀ⲛⲟⲩϯ after a feminine one. ⲡⲓⲣⲱⲙⲓ ⲥ̀ⲛⲁⲩ is the two men (Luke 9:32, where the Bible writes ⲃ̅), and ϫⲓϫ ⲥ̀ⲛⲟⲩϯ is two hands (Matthew 18:8).",
+    "Some numbers have a masculine and a feminine form, and the form follows the gender of the thing you count. In the New Testament and in the hymns four of them change, the final ⲧ becoming ϯ: two is ⲥ̀ⲛⲁⲩ or ⲥ̀ⲛⲟⲩϯ, three is ϣⲟⲙⲧ or ϣⲟⲙϯ, nine is ⲯⲓⲧ or ⲯⲓϯ and ten is ⲙⲏⲧ or ⲙⲏϯ. Feminine one is ⲟⲩⲓ. The grammars also give ϣⲁϣϥⲓ for seven and ϣ̀ⲙⲏⲛⲓ for eight; the Bible and the Hymn of the Virtues write the plain ϣⲁϣϥ and ϣ̀ⲙⲏⲛ, so you will see both. For four, five and six the main Bohairic grammars give no feminine at all; some school tables have ϥ̀ⲧⲟ, ϯⲉ̀ and ⲥⲟ, which look Sahidic, so this lesson leaves them out. So ϣⲟⲙⲧ ⲛ̀ϣⲏⲣⲓ is three sons, but ϣⲟⲙϯ ⲛ̀ϣⲉⲣⲓ is three daughters (ϣⲉⲣⲓ, daughter, is feminine, like ϫⲓϫ, hand).",
+    "You hear the feminine numbers in the Hymn of the Virtues (Ϯⲙⲏⲧⲥ̀ⲛⲟⲩϯ), which counts the twelve virtues of the Holy Spirit: Ϯϩⲟⲩⲓϯ ⲧⲉ ϯⲁ̀ⲅⲁⲡⲏ, the first is love; Ϯⲙⲁϩⲥ̀ⲛⲟⲩϯ ⲧⲉ ϯϩⲉⲗⲡⲓⲥ, the second is hope; Ϯⲙⲁϩϣⲟⲙϯ ⲧⲉ ϯⲡⲓⲥⲧⲓⲥ, the third is faith. First, second, third and so on are made with ⲙⲁϩ in front of the number, with ϯ in front for the feminine: ϯⲙⲁϩⲥ̀ⲛⲟⲩϯ, the second (feminine); ⲡⲓⲙⲁϩⲥ̀ⲛⲁⲩ, the second (masculine). First is its own word, ϯϩⲟⲩⲓϯ (feminine) or ⲡⲓϩⲟⲩⲓⲧ (masculine). The hymn keeps the ordinary form of four to eight (ϯⲙⲁϩϥ̀ⲧⲟⲟⲩ, the fourth) and changes only two, three, nine and ten (ϯⲙⲁϩⲙⲏϯ, the tenth); the Bible counts the twelve foundations of Revelation 21:19 to 20 the same way."
+   ],
+   "words": [
+    {
+     "read": "o-wai",
+     "cop": "ⲟⲩⲁⲓ",
+     "en": "one",
+     "note": ""
+    },
+    {
+     "read": "esnav",
+     "cop": "ⲥ̀ⲛⲁⲩ",
+     "en": "two",
+     "note": ""
+    },
+    {
+     "read": "shomt",
+     "cop": "ϣⲟⲙⲧ",
+     "en": "three",
+     "note": ""
+    },
+    {
+     "read": "eftou",
+     "cop": "ϥ̀ⲧⲟⲩ",
+     "en": "four",
+     "note": "Takla writes four ϥ̀ⲧⲱⲟⲩ by itself and ϥ̀ⲧⲟⲩ before a noun, as Mallon does (§176: ϥ̀ⲧⲱⲟⲩ, ϥ̀ⲧⲟⲩ-); Saji Neman, Younan, Rahib 1888 and Labib 1923 write ϥ̀ⲧⲟⲩ."
+    },
+    {
+     "read": "etiou",
+     "cop": "ⲧ̀ⲓⲟⲩ",
+     "en": "five",
+     "note": "Also written ϯⲟⲩ (Takla, Saji Neman p. 88); ϯⲟⲩ is the older spelling in Mallon, Tattam, Stern and Woide, ⲧ̀ⲓⲟⲩ the one in Rahib 1888 and Labib 1923."
+    },
+    {
+     "read": "soou",
+     "cop": "ⲥⲟⲟⲩ",
+     "en": "six",
+     "note": ""
+    },
+    {
+     "read": "shashf",
+     "cop": "ϣⲁϣϥ",
+     "en": "seven",
+     "note": ""
+    },
+    {
+     "read": "eshmeen",
+     "cop": "ϣ̀ⲙⲏⲛ",
+     "en": "eight",
+     "note": ""
+    },
+    {
+     "read": "psit",
+     "cop": "ⲯⲓⲧ",
+     "en": "nine",
+     "note": ""
+    },
+    {
+     "read": "meet",
+     "cop": "ⲙⲏⲧ",
+     "en": "ten",
+     "note": ""
+    },
+    {
+     "read": "esnoti",
+     "cop": "ⲥ̀ⲛⲟⲩϯ",
+     "en": "two (with a feminine noun)",
+     "note": "ϫⲓϫ ⲥ̀ⲛⲟⲩϯ, two hands (Matthew 18:8). The masculine is ⲥ̀ⲛⲁⲩ."
+    },
+    {
+     "read": "shomti",
+     "cop": "ϣⲟⲙϯ",
+     "en": "three (with a feminine noun)",
+     "note": "ϣⲟⲙϯ ⲛ̀ϣⲉⲣⲓ, three daughters (Younan p. 54). The masculine is ϣⲟⲙⲧ."
+    },
+    {
+     "read": "psiti",
+     "cop": "ⲯⲓϯ",
+     "en": "nine (with a feminine noun)",
+     "note": "The masculine is ⲯⲓⲧ."
+    },
+    {
+     "read": "meeti",
+     "cop": "ⲙⲏϯ",
+     "en": "ten (with a feminine noun)",
+     "note": "The masculine is ⲙⲏⲧ."
+    },
+    {
+     "read": "o-i",
+     "cop": "ⲟⲩⲓ",
+     "en": "one (with a feminine noun)",
+     "note": "The masculine is ⲟⲩⲁⲓ. Younan writes it oui; no book confirms the sound, which is the course rule for ⲟⲩ before a vowel."
+    },
+    {
+     "read": "shashfi",
+     "cop": "ϣⲁϣϥⲓ",
+     "en": "seven (with a feminine noun, in the grammars)",
+     "note": "The Bible and the Hymn of the Virtues write the plain ϣⲁϣϥ even with a feminine noun."
+    },
+    {
+     "read": "eshmeeni",
+     "cop": "ϣ̀ⲙⲏⲛⲓ",
+     "en": "eight (with a feminine noun, in the grammars)",
+     "note": "The Bible and the Hymn of the Virtues write the plain ϣ̀ⲙⲏⲛ even with a feminine noun."
+    },
+    {
+     "read": "pimahesnav",
+     "cop": "ⲡⲓⲙⲁϩⲥ̀ⲛⲁⲩ",
+     "en": "the second (masculine)",
+     "note": "The masculine ones are ⲡⲓⲙⲁϩ and the number: ⲡⲓⲙⲁϩϣⲟⲙⲧ, the third (Deacons L2 p32)."
+    },
+    {
+     "read": "timahesnoti",
+     "cop": "ϯⲙⲁϩⲥ̀ⲛⲟⲩϯ",
+     "en": "the second (feminine)",
+     "note": "In the Hymn of the Virtues: Ϯⲙⲁϩⲥ̀ⲛⲟⲩϯ ⲧⲉ ϯϩⲉⲗⲡⲓⲥ, the second is hope."
+    },
+    {
+     "read": "tihouiti",
+     "cop": "ϯϩⲟⲩⲓϯ",
+     "en": "the first (feminine)",
+     "note": "In the Hymn of the Virtues: Ϯϩⲟⲩⲓϯ ⲧⲉ ϯⲁ̀ⲅⲁⲡⲏ, the first is love. The masculine is ⲡⲓϩⲟⲩⲓⲧ (Deacons L2 p32). Also ϣⲟⲣⲡⲓ (masculine ϣⲟⲣⲡ), which always comes before the noun (Mallon §184)."
+    }
+   ],
+   "phrases": [
+    {
+     "read": "shomt engom",
+     "cop": "ϣⲟⲙⲧ ⲛ̀ϫⲱⲙ",
+     "en": "three books",
+     "note": ""
+    },
+    {
+     "read": "psit enromi",
+     "cop": "ⲯⲓⲧ ⲛ̀ⲣⲱⲙⲓ",
+     "en": "nine men",
+     "note": ""
+    },
+    {
+     "read": "psiti eneshimi",
+     "cop": "ⲯⲓϯ ⲛ̀ⲥ̀ϩⲓⲙⲓ",
+     "en": "nine women",
+     "note": ""
+    },
+    {
+     "read": "meet enalou",
+     "cop": "ⲙⲏⲧ ⲛ̀ⲁ̀ⲗⲟⲩ",
+     "en": "ten boys",
+     "note": ""
+    },
+    {
+     "read": "piromi esnav",
+     "cop": "ⲡⲓⲣⲱⲙⲓ ⲥ̀ⲛⲁⲩ",
+     "en": "the two men",
+     "note": ""
+    },
+    {
+     "read": "Tieshimi esnoti",
+     "cop": "ϯⲥ̀ϩⲓⲙⲓ ⲥ̀ⲛⲟⲩϯ",
+     "en": "the two women",
+     "note": ""
+    },
+    {
+     "read": "jig esnoti",
+     "cop": "ϫⲓϫ ⲥ̀ⲛⲟⲩϯ",
+     "en": "two hands",
+     "note": ""
+    },
+    {
+     "read": "shomti ensheri",
+     "cop": "ϣⲟⲙϯ ⲛ̀ϣⲉⲣⲓ",
+     "en": "three daughters",
+     "note": ""
+    },
+    {
+     "read": "Tihouiti te tiaghapee",
+     "cop": "Ϯϩⲟⲩⲓϯ ⲧⲉ ϯⲁ̀ⲅⲁⲡⲏ",
+     "en": "The first is love.",
+     "note": ""
+    },
+    {
+     "read": "Timahesnoti te tihelpis",
+     "cop": "Ϯⲙⲁϩⲥ̀ⲛⲟⲩϯ ⲧⲉ ϯϩⲉⲗⲡⲓⲥ",
+     "en": "The second is hope.",
+     "note": ""
+    },
+    {
+     "read": "Timahshomti te tipistis",
+     "cop": "Ϯⲙⲁϩϣⲟⲙϯ ⲧⲉ ϯⲡⲓⲥⲧⲓⲥ",
+     "en": "The third is faith.",
+     "note": ""
+    },
+    {
+     "read": "Timahmeeti te tihipomonee",
+     "cop": "Ϯⲙⲁϩⲙⲏϯ ⲧⲉ ϯϩⲩⲡⲟⲙⲟⲛⲏ",
+     "en": "The tenth is patience.",
+     "note": ""
+    }
+   ],
+   "tables": [
+    {
+     "caption": "The numerals",
+     "cols": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "rows": [
+      {
+       "label": "",
+       "cells": [
+        {
+         "read": "1",
+         "cop": "ⲁ̅"
+        },
+        {
+         "read": "2",
+         "cop": "ⲃ̅"
+        },
+        {
+         "read": "3",
+         "cop": "ⲅ̅"
+        },
+        {
+         "read": "4",
+         "cop": "ⲇ̅"
+        },
+        {
+         "read": "5",
+         "cop": "ⲉ̅"
+        },
+        {
+         "read": "6",
+         "cop": "ⲋ̅"
+        },
+        {
+         "read": "7",
+         "cop": "ⲍ̅"
+        },
+        {
+         "read": "8",
+         "cop": "ⲏ̅"
+        },
+        {
+         "read": "9",
+         "cop": "ⲑ̅"
+        },
+        {
+         "read": "10",
+         "cop": "ⲓ̅"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "caption": "Numbers with a feminine form",
+     "cols": [
+      "",
+      "1",
+      "2",
+      "3",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "rows": [
+      {
+       "label": "masculine",
+       "cells": [
+        {
+         "read": "o-wai",
+         "cop": "ⲟⲩⲁⲓ"
+        },
+        {
+         "read": "esnav",
+         "cop": "ⲥ̀ⲛⲁⲩ"
+        },
+        {
+         "read": "shomt",
+         "cop": "ϣⲟⲙⲧ"
+        },
+        {
+         "read": "shashf",
+         "cop": "ϣⲁϣϥ"
+        },
+        {
+         "read": "eshmeen",
+         "cop": "ϣ̀ⲙⲏⲛ"
+        },
+        {
+         "read": "psit",
+         "cop": "ⲯⲓⲧ"
+        },
+        {
+         "read": "meet",
+         "cop": "ⲙⲏⲧ"
+        }
+       ]
+      },
+      {
+       "label": "feminine",
+       "cells": [
+        {
+         "read": "o-i",
+         "cop": "ⲟⲩⲓ"
+        },
+        {
+         "read": "esnoti",
+         "cop": "ⲥ̀ⲛⲟⲩϯ"
+        },
+        {
+         "read": "shomti",
+         "cop": "ϣⲟⲙϯ"
+        },
+        {
+         "read": "shashfi",
+         "cop": "ϣⲁϣϥⲓ"
+        },
+        {
+         "read": "eshmeeni",
+         "cop": "ϣ̀ⲙⲏⲛⲓ"
+        },
+        {
+         "read": "psiti",
+         "cop": "ⲯⲓϯ"
+        },
+        {
+         "read": "meeti",
+         "cop": "ⲙⲏϯ"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "church": []
+  },
+  {
+   "lesson": "2-7",
+   "url": "https://tasbeha.org/learn-coptic/2-7",
+   "title": "Peace to you, thank you, please",
+   "subtitle": "You greet someone and have a first short conversation.",
+   "goal": "By the end: Ask how someone is, answer, say thank you and please, and ask who someone is.",
+   "letters": [],
+   "learn": [
+    "These are the everyday phrases the sources teach for a first conversation. Learn each as a whole phrase, then listen for the pieces you already know: ⲡⲉⲕ- (your), ⲁ̀ⲛⲟⲕ ⲡⲉ (I am), ⲛⲓⲙ (who).",
+    "ⲥⲁϫⲓ means speak: it is the word in the title of the course Ⲥⲁϫⲓ ⲛⲉⲙⲁⲛ, \"Speak with us\", that many people learned Coptic from."
+   ],
+   "words": [
+    {
+     "read": "Shere",
+     "cop": "Ⲭⲉⲣⲉ",
+     "en": "hail (a greeting)",
+     "note": "The angel's greeting to Mary (Luke 1:28) and the word that opens the apostles' letter (Acts 15:23); in the hymns it is Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ, hail to you, Mary."
+    },
+    {
+     "read": "tihireenee noten",
+     "cop": "ϯϩⲓⲣⲏⲛⲏ ⲛⲱⲧⲉⲛ",
+     "en": "peace to you (to several people)",
+     "note": "What Jesus says to the disciples. ϯϩⲓⲣⲏⲛⲏ, the peace, is also in the Deacons' School word list (L1 p12)."
+    },
+    {
+     "read": "ash pe pekreeti",
+     "cop": "ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲏϯ",
+     "en": "how are you? (to a man)",
+     "note": "Literally \"what is your state?\" A classroom phrase (Saji Neman, the Deacons' School) built on Bible grammar (ⲁϣ ⲡⲉ + your + the noun, as in Matthew 5:46, ⲁϣ ⲡⲉ ⲡⲉⲧⲉⲛⲃⲉⲭⲉ, what is your reward). To several people it is ⲁϣ ⲡⲉ ⲡⲉⲧⲉⲛⲣⲏϯ (p. 77). The 1888 school dialogue in Rāhib asks the same with ⲡⲱⲥ, how: Ⲡⲱⲥ ⲡⲉ ⲡⲉⲧⲉⲛⲣⲏϯ, how are you (to several), 'كيف حالكم' (p. 41)."
+    },
+    {
+     "read": "ash pe pereeti",
+     "cop": "ⲁϣ ⲡⲉ ⲡⲉⲣⲏϯ",
+     "en": "how are you? (to a woman)",
+     "note": "Said to a woman (Saji Neman 1 p. 56); ⲡⲉⲣⲏϯ is your state with ⲡⲉ-, your to a woman."
+    },
+    {
+     "read": "tiowog",
+     "cop": "ϯⲟⲩⲟϫ",
+     "en": "I am well",
+     "note": "A classroom phrase, in the school dialogue of Rāhib's 1888 exercise book and taught by Saji Neman and the Deacons' School, not a church one. We are well: ⲧⲉⲛⲟⲩⲟϫ (Saji Neman 2 p. 16). She is well is the next word. Said by a man or a woman, ϯⲟⲩⲟϫ is the same."
+    },
+    {
+     "read": "esowog",
+     "cop": "ⲥ̀ⲟⲩⲟϫ",
+     "en": "she is well",
+     "note": "She is well (Saji Neman 1 p. 79). ϯⲟⲩⲟϫ, I am well, is the same whether a man or a woman says it."
+    },
+    {
+     "read": "tishepehmot entotk",
+     "cop": "ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧⲕ",
+     "en": "thank you (to a man)",
+     "note": "Literally \"I receive grace from your hand\": ϣⲉⲡ receive, ϩ̀ⲙⲟⲧ grace, ⲛ̀ⲧⲟⲧⲕ from your hand (Saji Neman 1 p. 21)."
+    },
+    {
+     "read": "tishepehmot entoti",
+     "cop": "ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟϯ",
+     "en": "thank you (to a woman)",
+     "note": "ⲛ̀ⲧⲟϯ, from your hand, is said to a woman, ⲛ̀ⲧⲟⲧⲕ to a man."
+    },
+    {
+     "read": "ariehmot",
+     "cop": "ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ",
+     "en": "please (go ahead; literally: do the favor)",
+     "note": "In church it is Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ, \"Lord, grant us\"; the jenkom on the ⲁ is how the hymn books and the 1948 conversation book print it."
+    },
+    {
+     "read": "enthok nim",
+     "cop": "ⲛ̀ⲑⲟⲕ ⲛⲓⲙ",
+     "en": "who are you? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "entho nim",
+     "cop": "ⲛ̀ⲑⲟ ⲛⲓⲙ",
+     "en": "who are you? (to a woman)",
+     "note": "Not heard in a lesson book: Mallon gives ⲛ̀ⲑⲟ as the pronoun you to a woman."
+    },
+    {
+     "read": "anok pe",
+     "cop": "ⲁ̀ⲛⲟⲕ ⲡⲉ",
+     "en": "it is I (with a name after it: I am …)",
+     "note": "You met ⲁⲛⲟⲕ (I) in lesson 1-2; the church books usually write it ⲁ̀ⲛⲟⲕ, with the jenkom. Same word, same reading."
+    },
+    {
+     "read": "saji",
+     "cop": "ⲥⲁϫⲓ",
+     "en": "speak",
+     "note": ""
+    },
+    {
+     "read": "hemsi",
+     "cop": "ϩⲉⲙⲥⲓ",
+     "en": "sit",
+     "note": ""
+    },
+    {
+     "read": "sotem",
+     "cop": "ⲥⲱⲧⲉⲙ",
+     "en": "listen, hear",
+     "note": ""
+    },
+    {
+     "read": "anav",
+     "cop": "ⲁⲛⲁⲩ",
+     "en": "look",
+     "note": ""
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Tihireenee noten",
+     "cop": "Ϯϩⲓⲣⲏⲛⲏ ⲛⲱⲧⲉⲛ",
+     "en": "Peace to you. (to several people)",
+     "note": ""
+    },
+    {
+     "read": "Et-hireenee nak",
+     "cop": "Ⲧ̀ϩⲓⲣⲏⲛⲏ ⲛⲁⲕ",
+     "en": "Peace to you. (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Et-hireenee ne",
+     "cop": "Ⲧ̀ϩⲓⲣⲏⲛⲏ ⲛⲉ",
+     "en": "Peace to you. (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Ash pe pekreeti",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲏϯ",
+     "en": "How are you? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Ash pe pereeti",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲣⲏϯ",
+     "en": "How are you? (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Tiowog",
+     "cop": "Ϯⲟⲩⲟϫ",
+     "en": "I am well.",
+     "note": ""
+    },
+    {
+     "read": "Anok pe Meena",
+     "cop": "Ⲁ̀ⲛⲟⲕ ⲡⲉ Ⲙⲏⲛⲁ",
+     "en": "I am Mina.",
+     "note": ""
+    },
+    {
+     "read": "Tishepehmot entotk",
+     "cop": "Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧⲕ",
+     "en": "Thank you. (to a man)",
+     "note": ""
+    },
+    {
+     "read": "saji neman",
+     "cop": "ⲥⲁϫⲓ ⲛⲉⲙⲁⲛ",
+     "en": "speak with us",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": []
+  },
+  {
+   "lesson": "2-8",
+   "url": "https://tasbeha.org/learn-coptic/2-8",
+   "title": "Good morning, yes, no and where",
+   "subtitle": "You meet someone at church or at their door.",
+   "goal": "By the end: Greet someone by the time of day and ask how they are, say yes and no, say here and outside, ask where someone is and why, and say he is not here or that you do not know.",
+   "letters": [],
+   "learn": [
+    "These are the words of the first minutes of a visit: good morning, good day and good evening, how are you, yes and no, here and outside, where and why. The greetings are the ones in a Clerical College conversation book of 1948 (ʿAbd as-Sayyid, Reading and Modern Conversations), in Saji Neman (Speak with us), the course that generations of Copts learned from, and in the Southern US diocese's language course; most of the other words are also in the Gospel readings. Learn each phrase whole, then look for the pieces you already know.",
+    "You greet by the time of day, then say who you greet. Ⲛⲁⲛⲉ ⲁ̀ⲧⲟⲟⲩⲓ̀ is good morning, Ⲛⲟϥⲣⲓ ⲉ̀ϩⲟⲟⲩ is good day and Ⲛⲁⲛⲉ ⲣⲟⲩϩⲓ is good evening. After it come ⲡⲁⲓⲱⲧ (my father), ⲧⲁⲙⲁⲩ (my mother), ⲡⲁⲥⲟⲛ (my brother), ⲧⲁⲥⲱⲛⲓ (my sister) or ⲡⲁϣ̀ⲫⲏⲣ (my friend, below): ⲡⲁ- and ⲧⲁ- (my) from lesson 2-3 in front of the family words you know. To greet someone when you meet, use peace to you from lesson 2-7: in Saji Neman visitors say Ⲧ̀ϩⲓⲣⲏⲛⲏ ⲛⲁⲕ to their host, who answers Ⲧ̀ϩⲓⲣⲏⲛⲏ ⲛⲱⲧⲉⲛ. Ⲭⲉⲣⲉ ⲛⲁⲕ, \"hail to you\", is not for that: it is the church's greeting to the saints and the Virgin (Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ, hail to you, O martyr; to a woman Ⲭⲉⲣⲉ ⲛⲉ), so this lesson does not teach it as a hello.",
+    "Yes is Ⲥⲉ or Ⲁ̀ϩⲁ, and no is Ⲙ̀ⲙⲟⲛ; the Gospel puts the last two side by side: let your yes be yes (ⲁ̀ϩⲁ ⲁ̀ϩⲁ) and your no be no (ⲙ̀ⲙⲟⲛ ⲙ̀ⲙⲟⲛ), Matthew 5:37; Ⲥⲉ is the yes of Matthew 9:28 and John 21:15. A short sentence is made negative by putting ⲁⲛ after the verb and the short words that go with it, which in a short sentence is the end: ϥ̀ⲭⲏ ⲙ̀ⲛⲁⲓ, he is here; ϥ̀ⲭⲏ ⲙ̀ⲛⲁⲓ ⲁⲛ, he is not here; ϯⲥⲱⲟⲩⲛ ⲁⲛ, I do not know. In ϥ̀ⲭⲏ, ϥ̀ is he in front of a verb (ⲥ̀ is she), and ⲭⲏ means is there. Ⲙⲏ at the start of a sentence makes it a question: Ⲙⲏ Ⲙⲁⲣⲕⲟⲥ ϥ̀ⲭⲏ ⲙ̀ⲛⲁⲓ, is Mark here? Saji Neman and the 1948 book use it for every yes-or-no question."
+   ],
+   "words": [
+    {
+     "read": "Se",
+     "cop": "Ⲥⲉ",
+     "en": "yes",
+     "note": "The plain yes: Ⲥⲉ Ⲡⲁϭⲟⲓⲥ, yes, Lord (John 21:15)."
+    },
+    {
+     "read": "Aha",
+     "cop": "Ⲁ̀ϩⲁ",
+     "en": "yes, indeed (also the answer to a call: coming!)",
+     "note": "Ⲁ̀ϩⲁ Ⲫⲓⲱⲧ, yes, Father (Matthew 11:26)."
+    },
+    {
+     "read": "Emmon",
+     "cop": "Ⲙ̀ⲙⲟⲛ",
+     "en": "no",
+     "note": "Ⲁ̀ϩⲁ ⲁ̀ϩⲁ, ⲙ̀ⲙⲟⲛ ⲙ̀ⲙⲟⲛ: yes yes, no no (Matthew 5:37)."
+    },
+    {
+     "read": "emnai",
+     "cop": "ⲙ̀ⲛⲁⲓ",
+     "en": "here",
+     "note": ""
+    },
+    {
+     "read": "savol",
+     "cop": "ⲥⲁⲃⲟⲗ",
+     "en": "outside",
+     "note": ""
+    },
+    {
+     "read": "tinou",
+     "cop": "ϯⲛⲟⲩ",
+     "en": "now",
+     "note": ""
+    },
+    {
+     "read": "nanef",
+     "cop": "ⲛⲁⲛⲉϥ",
+     "en": "he is well, it is good (masculine)",
+     "note": "Of a woman or a feminine thing: ⲛⲁⲛⲉⲥ, nanes (Saji Neman 1 p. 21, p. 25; Matthew 17:4). The answer to how is your father: Ⲛⲁⲛⲉϥ, he is well (Saji Neman 1 p. 50, p. 56)."
+    },
+    {
+     "read": "nanes",
+     "cop": "ⲛⲁⲛⲉⲥ",
+     "en": "she is well, it is good (feminine)",
+     "note": "The feminine of ⲛⲁⲛⲉϥ."
+    },
+    {
+     "read": "Afthon",
+     "cop": "Ⲁϥⲑⲱⲛ",
+     "en": "where is he? where is …? (of a man or a masculine thing)",
+     "note": "Of a woman: Ⲁⲥⲑⲱⲛ, aston (Saji Neman 1 p. 56, Saji Neman 2 p. 17; 1 Corinthians 15:55). Of several: Ⲁⲩⲑⲱⲛ, avthon (Saji Neman 2 p. 15, p. 18; John 8:10)."
+    },
+    {
+     "read": "aston",
+     "cop": "Ⲁⲥⲑⲱⲛ",
+     "en": "where is she? (of a woman or a feminine thing)",
+     "note": "The feminine of Ⲁϥⲑⲱⲛ; said aston, with a t after the ⲥ."
+    },
+    {
+     "read": "ethve ou",
+     "cop": "ⲉⲑⲃⲉ ⲟⲩ",
+     "en": "why?",
+     "note": "Literally for what. The Bible often writes it as one word, ⲉⲑⲃⲉⲟⲩ."
+    },
+    {
+     "read": "je",
+     "cop": "ϫⲉ",
+     "en": "because; that",
+     "note": "The answer to ⲉⲑⲃⲉ ⲟⲩ starts with ϫⲉ. Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧⲕ ϫⲉ ⲁⲕⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲓ, I thank you because you heard me (John 11:41)."
+    },
+    {
+     "read": "paeshfeer",
+     "cop": "ⲡⲁϣ̀ⲫⲏⲣ",
+     "en": "my friend (masculine)",
+     "note": "Ϫⲉ ⲛ̀ⲑⲟϥ ⲡⲉ ⲡⲁϣ̀ⲫⲏⲣ, because he is my friend (Saji Neman 1 p. 27)."
+    },
+    {
+     "read": "taeshferi",
+     "cop": "ⲧⲁϣ̀ⲫⲉⲣⲓ",
+     "en": "my friend (feminine)",
+     "note": "Sung in the St. Mary Doxology from the Song of Songs: ϫⲉ ⲧⲁⲥⲱⲛⲓ ⲟⲩⲟϩ ⲧⲁϣ̀ⲫⲉⲣⲓ, my sister and my friend. The masculine is ⲡⲁϣ̀ⲫⲏⲣ; the vowel changes, ϣ̀ⲫⲏⲣ and ϣ̀ⲫⲉⲣⲓ."
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Nane a-to-ou-i paiot",
+     "cop": "Ⲛⲁⲛⲉ ⲁ̀ⲧⲟⲟⲩⲓ̀ ⲡⲁⲓⲱⲧ",
+     "en": "Good morning, father.",
+     "note": ""
+    },
+    {
+     "read": "Nane a-to-ou-i tamav",
+     "cop": "Ⲛⲁⲛⲉ ⲁ̀ⲧⲟⲟⲩⲓ̀ ⲧⲁⲙⲁⲩ",
+     "en": "Good morning, mother.",
+     "note": ""
+    },
+    {
+     "read": "Nofri ehoou tamav",
+     "cop": "Ⲛⲟϥⲣⲓ ⲉ̀ϩⲟⲟⲩ ⲧⲁⲙⲁⲩ",
+     "en": "Good day, mother.",
+     "note": ""
+    },
+    {
+     "read": "Nofri ehoou paiot",
+     "cop": "Ⲛⲟϥⲣⲓ ⲉ̀ϩⲟⲟⲩ ⲡⲁⲓⲱⲧ",
+     "en": "Good day, father.",
+     "note": ""
+    },
+    {
+     "read": "Nane rouhi pason",
+     "cop": "Ⲛⲁⲛⲉ ⲣⲟⲩϩⲓ ⲡⲁⲥⲟⲛ",
+     "en": "Good evening, brother.",
+     "note": ""
+    },
+    {
+     "read": "Nane rouhi tasoni",
+     "cop": "Ⲛⲁⲛⲉ ⲣⲟⲩϩⲓ ⲧⲁⲥⲱⲛⲓ",
+     "en": "Good evening, sister.",
+     "note": ""
+    },
+    {
+     "read": "Ash pe pekreeti paeshfeer",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲕⲣⲏϯ ⲡⲁϣ̀ⲫⲏⲣ",
+     "en": "How are you, my friend? (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Ash pe pereeti taeshferi",
+     "cop": "Ⲁϣ ⲡⲉ ⲡⲉⲣⲏϯ ⲧⲁϣ̀ⲫⲉⲣⲓ",
+     "en": "How are you, my friend? (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Efkee emnai an",
+     "cop": "Ϥ̀ⲭⲏ ⲙ̀ⲛⲁⲓ ⲁⲛ",
+     "en": "He is not here.",
+     "note": ""
+    },
+    {
+     "read": "Eskee emnai an",
+     "cop": "Ⲥ̀ⲭⲏ ⲙ̀ⲛⲁⲓ ⲁⲛ",
+     "en": "She is not here.",
+     "note": ""
+    },
+    {
+     "read": "Tisooun an",
+     "cop": "Ϯⲥⲱⲟⲩⲛ ⲁⲛ",
+     "en": "I don't know.",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": [
+    "In church. Ⲭⲉⲣⲉ ⲛⲉ, hail to you said to a woman, is how the hymns greet the Virgin (Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ, Hail to you, Mary). Ⲁ̀ϩⲁ Ⲫⲓⲱⲧ, yes, Father, is Matthew 11:26."
+   ]
+  },
+  {
+   "lesson": "2-9",
+   "url": "https://tasbeha.org/learn-coptic/2-9",
+   "title": "A visit",
+   "subtitle": "You arrive at a house and stay for a few minutes.",
+   "goal": "By the end: Welcome a guest, ask someone to come in, say thank you and you're welcome, say thank God, and say goodbye.",
+   "letters": [],
+   "learn": [
+    "These are the words of a visit, after the greeting of lesson 2-8: please come in, thank you and you're welcome, and goodbye. Nearly all of them are taken from the short dialogues of Saji Neman (Speak with us), the course that generations of Copts learned from, and most are also words you hear in the Gospel readings. Learn each phrase whole, then look for the pieces you already know.",
+    "Thank you changes with the person you thank: Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧⲕ to a man (lesson 2-7), Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟϯ to a woman. The usual answer to how are you is to thank God: Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧϥ ⲙ̀Ⲫ̀ⲛⲟⲩϯ. The textbook answer to thank you is Ⲙ̀ⲙⲟⲛ ϩ̀ⲗⲓ, there is nothing at all: the words are real Coptic, but as a reply to thanks it is the answer the course books teach (Saji Neman, Binūb), not something from church use or from the conversation book of 1948. Please come in is Ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲁ̀ⲙⲟⲩ ⲉ̀ϧⲟⲩⲛ; ⲁ̀ⲙⲟⲩ is come, said to a man.",
+    "Ⲟⲩϫⲁⲓ means be well, be sound (the noun ⲡⲓⲟⲩϫⲁⲓ is salvation). It is the last word of the apostles' letter in Acts 15:29, it is the goodbye Saji Neman teaches, and Mallon prints an old Bohairic epitaph that closes with it: peace, amen, salvation in the Lord (Mallon p. 134). The reply may add in the Lord: Ⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̅ⲟ̅ⲥ̅. Ⲡ̅ⲟ̅ⲥ̅ with a line over it is the short way the books write Ⲡ̀ϭⲟⲓⲥ, the Lord, just as Ⲫ̅ϯ̅ is short for Ⲫ̀ⲛⲟⲩϯ, God: say the whole word.",
+    "Rāhib's school book of 1888 has a second way to say please and a welcome, both in its dialogues of a visit: Ⲁ̀ⲣⲓⲕⲁⲧⲁⲝⲓⲟⲓⲛ, please, go ahead (the host to a guest, and at a meal when everything is ready), and Ⲕⲁⲗⲱⲥ ⲁⲕⲓ̀ ϣⲁⲣⲟⲛ, welcome (literally: well, you have come to us). Both are mostly Greek words written in Coptic letters (ⲕⲁⲗⲱⲥ, kalos, well; ⲕⲁⲧⲁⲝⲓⲟⲓⲛ, katáxion, to deem worthy), so they are learned whole. When a traveler leaves, the host says Ϧⲉⲛ ⲟⲩϩⲓⲣⲏⲛⲏ, go in peace, the same words as in the Gospels."
+   ],
+   "words": [
+    {
+     "read": "emasho",
+     "cop": "ⲉ̀ⲙⲁϣⲱ",
+     "en": "very, very much",
+     "note": "Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧⲕ ⲉ̀ⲙⲁϣⲱ, thank you very much (Deacons L4 p25)."
+    },
+    {
+     "read": "amou",
+     "cop": "ⲁ̀ⲙⲟⲩ",
+     "en": "come (to a man)",
+     "note": "To a woman: ⲁ̀ⲙⲏ, amee (Saji Neman 1 p. 75; John 4:16, ⲁ̀ⲙⲏ ⲉ̀ⲙ̀ⲛⲁⲓ, come here). To several: ⲁ̀ⲙⲱⲓⲛⲓ, amoini (Saji Neman 1 p. 77, Saji Neman 2 p. 19; Matthew 28:6)."
+    },
+    {
+     "read": "amee",
+     "cop": "ⲁ̀ⲙⲏ",
+     "en": "come (to a woman)",
+     "note": "John 4:16 has ⲁ̀ⲙⲏ ⲉ̀ⲙ̀ⲛⲁⲓ, come here, said to a woman."
+    },
+    {
+     "read": "ougai",
+     "cop": "ⲟⲩϫⲁⲓ",
+     "en": "goodbye (literally: be well)",
+     "note": "The last word of the apostles' letter to Antioch (Acts 15:29). Saji Neman glosses it good bye. Mallon gives it as be sound, be in good health, and the noun as salvation; the qualitative ⲟⲩⲟϫ is the ⲟⲩⲟϫ of ϯⲟⲩⲟϫ in lesson 2-7. The oldest printed Arabic exercise book we hold, Rāhib 1888, already uses it as a farewell with a greeting to the family: Ⲟⲩϫⲁⲓ ϣⲓⲛⲓ ⲉ̀ⲡⲉⲕⲓⲱⲧ (p. 51)."
+    }
+   ],
+   "phrases": [
+    {
+     "read": "Ariehmot amou ekhoun",
+     "cop": "Ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲁ̀ⲙⲟⲩ ⲉ̀ϧⲟⲩⲛ",
+     "en": "Please come in. (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Ariehmot amee ekhoun",
+     "cop": "Ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲁ̀ⲙⲏ ⲉ̀ϧⲟⲩⲛ",
+     "en": "Please come in. (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Kalos aki sharon",
+     "cop": "Ⲕⲁⲗⲱⲥ ⲁⲕⲓ̀ ϣⲁⲣⲟⲛ",
+     "en": "Welcome. (literally: well, you have come to us)",
+     "note": ""
+    },
+    {
+     "read": "Arikataksioin",
+     "cop": "Ⲁ̀ⲣⲓⲕⲁⲧⲁⲝⲓⲟⲓⲛ",
+     "en": "Please, go ahead. (the host to a guest; Greek in Coptic letters)",
+     "note": ""
+    },
+    {
+     "read": "Tishepehmot entoti",
+     "cop": "Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟϯ",
+     "en": "Thank you. (to a woman)",
+     "note": ""
+    },
+    {
+     "read": "Emmon ehli",
+     "cop": "Ⲙ̀ⲙⲟⲛ ϩ̀ⲗⲓ",
+     "en": "You're welcome. (the textbook reply; literally: there is nothing at all)",
+     "note": ""
+    },
+    {
+     "read": "Tishepehmot entotf emefnoti",
+     "cop": "Ϯϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧϥ ⲙ̀Ⲫ̀ⲛⲟⲩϯ",
+     "en": "Thank God. (the answer to how are you)",
+     "note": ""
+    },
+    {
+     "read": "Ougai khen Epshois",
+     "cop": "Ⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̀ϭⲟⲓⲥ",
+     "en": "Goodbye, in the Lord. (the reply to Ⲟⲩϫⲁⲓ)",
+     "note": ""
+    },
+    {
+     "read": "Ougai shini epekiot",
+     "cop": "Ⲟⲩϫⲁⲓ ϣⲓⲛⲓ ⲉ̀ⲡⲉⲕⲓⲱⲧ",
+     "en": "Goodbye, and greet your father. (to a man)",
+     "note": ""
+    },
+    {
+     "read": "Khen ouhireenee",
+     "cop": "Ϧⲉⲛ ⲟⲩϩⲓⲣⲏⲛⲏ",
+     "en": "Go in peace. (to a man leaving)",
+     "note": ""
+    }
+   ],
+   "tables": [],
+   "church": [
+    "In church. Ⲟⲩϫⲁⲓ you hear in the readings (Acts 15:29) and in the word ⲡⲓⲟⲩϫⲁⲓ, salvation. Ⲡ̅ⲟ̅ⲥ̅ and Ⲫ̅ϯ̅ are the abbreviations you see on every page of the church books. In church ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ is Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ, Lord, grant us."
+   ]
+  }
+ ]
+}

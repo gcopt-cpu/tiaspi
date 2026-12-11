@@ -1,0 +1,17 @@
+{
+ "about": "Prompt and reply pairs for the reply exercise. Each pair points at items of content/conversation/tasbeha-learn-raw.json by lesson, kind (p = Say it phrase, w = word) and position, so no Coptic is typed here. prompt_en and reply_en must match the source English exactly; the build stops if the source changes. Every pair is a draft until a reviewer approves it. 'why' quotes where tasbeha.org itself gives the reply.",
+ "pairs": [
+  {"prompt": "1-4:p0", "prompt_en": "What is your name? (to a man)", "reply": "1-4:p4", "reply_en": "My name is Peter.", "why": "Lesson 1-4 goal: ask \"What is your name?\" and answer.", "review_status": "draft"},
+  {"prompt": "1-4:p1", "prompt_en": "What is your name? (to a woman)", "reply": "1-4:p4", "reply_en": "My name is Peter.", "why": "Lesson 1-4 goal: ask \"What is your name?\" and answer. Reviewer: the reply is a man's name; confirm it suits this prompt.", "review_status": "draft"},
+  {"prompt": "1-7:p0", "prompt_en": "What is your name? (to a man)", "reply": "1-7:p4", "reply_en": "My name is Mina.", "why": "Lesson 1-7 reads these lines as one short conversation.", "review_status": "draft"},
+  {"prompt": "1-7:p7", "prompt_en": "Who is this?", "reply": "1-7:p8", "reply_en": "This is Mark.", "why": "Lesson 1-7 reads these lines as one short conversation.", "review_status": "draft"},
+  {"prompt": "2-7:p3", "prompt_en": "How are you? (to a man)", "reply": "2-7:p5", "reply_en": "I am well.", "why": "Lesson 2-7 goal: ask how someone is, answer.", "review_status": "draft"},
+  {"prompt": "2-7:p4", "prompt_en": "How are you? (to a woman)", "reply": "2-7:p5", "reply_en": "I am well.", "why": "Lesson 2-7: I am well is the same whether a man or a woman says it.", "review_status": "draft"},
+  {"prompt": "2-7:p3", "prompt_en": "How are you? (to a man)", "reply": "2-9:p6", "reply_en": "Thank God. (the answer to how are you)", "why": "Lesson 2-9: the usual answer to how are you is to thank God.", "review_status": "draft"},
+  {"prompt": "2-8:p6", "prompt_en": "How are you, my friend? (to a man)", "reply": "2-9:p6", "reply_en": "Thank God. (the answer to how are you)", "why": "Lesson 2-9: the usual answer to how are you is to thank God.", "review_status": "draft"},
+  {"prompt": "2-8:p7", "prompt_en": "How are you, my friend? (to a woman)", "reply": "2-9:p6", "reply_en": "Thank God. (the answer to how are you)", "why": "Lesson 2-9: the usual answer to how are you is to thank God.", "review_status": "draft"},
+  {"prompt": "2-7:p7", "prompt_en": "Thank you. (to a man)", "reply": "2-9:p5", "reply_en": "You're welcome. (the textbook reply; literally: there is nothing at all)", "why": "Lesson 2-9: the textbook answer to thank you is this phrase (Saji Neman, Binūb), not a church usage.", "review_status": "draft"},
+  {"prompt": "2-9:p4", "prompt_en": "Thank you. (to a woman)", "reply": "2-9:p5", "reply_en": "You're welcome. (the textbook reply; literally: there is nothing at all)", "why": "Lesson 2-9: the textbook answer to thank you.", "review_status": "draft"},
+  {"prompt": "2-9:w3", "prompt_en": "goodbye (literally: be well)", "reply": "2-9:p7", "reply_en": "Goodbye, in the Lord. (the reply to Ⲟⲩϫⲁⲓ)", "why": "Lesson 2-9 gives this as the reply to the goodbye.", "review_status": "draft"}
+ ]
+}

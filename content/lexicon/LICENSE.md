@@ -1,0 +1,1 @@
+The data in this folder is derived from the Comprehensive Coptic Lexicon v1.2 (Coptic Dictionary Online, KELLIA; BBAW and DDGLC), https://doi.org/10.17169/refubium-27566, and is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The application code is under its own licence and is not covered by this notice.

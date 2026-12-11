@@ -1,0 +1,615 @@
+{
+ "source_id": "src-unicode-ucd",
+ "unicode_version": "15.1.0",
+ "generated": "2026-12-11",
+ "letters": [
+  {
+   "id": "letter:2C81",
+   "order": 1,
+   "small": "ⲁ",
+   "capital": "Ⲁ",
+   "codepoint_small": "U+2C81",
+   "codepoint_capital": "U+2C80",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER ALFA",
+   "name_draft": "Alfa",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C83",
+   "order": 2,
+   "small": "ⲃ",
+   "capital": "Ⲃ",
+   "codepoint_small": "U+2C83",
+   "codepoint_capital": "U+2C82",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER VIDA",
+   "name_draft": "Vida",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C85",
+   "order": 3,
+   "small": "ⲅ",
+   "capital": "Ⲅ",
+   "codepoint_small": "U+2C85",
+   "codepoint_capital": "U+2C84",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER GAMMA",
+   "name_draft": "Gamma",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C87",
+   "order": 4,
+   "small": "ⲇ",
+   "capital": "Ⲇ",
+   "codepoint_small": "U+2C87",
+   "codepoint_capital": "U+2C86",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER DALDA",
+   "name_draft": "Dalda",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C89",
+   "order": 5,
+   "small": "ⲉ",
+   "capital": "Ⲉ",
+   "codepoint_small": "U+2C89",
+   "codepoint_capital": "U+2C88",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER EIE",
+   "name_draft": "Eie",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C8B",
+   "order": 6,
+   "small": "ⲋ",
+   "capital": "Ⲋ",
+   "codepoint_small": "U+2C8B",
+   "codepoint_capital": "U+2C8A",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER SOU",
+   "name_draft": "Sou",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C8D",
+   "order": 7,
+   "small": "ⲍ",
+   "capital": "Ⲍ",
+   "codepoint_small": "U+2C8D",
+   "codepoint_capital": "U+2C8C",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER ZATA",
+   "name_draft": "Zata",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C8F",
+   "order": 8,
+   "small": "ⲏ",
+   "capital": "Ⲏ",
+   "codepoint_small": "U+2C8F",
+   "codepoint_capital": "U+2C8E",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER HATE",
+   "name_draft": "Hate",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C91",
+   "order": 9,
+   "small": "ⲑ",
+   "capital": "Ⲑ",
+   "codepoint_small": "U+2C91",
+   "codepoint_capital": "U+2C90",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER THETHE",
+   "name_draft": "Thethe",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C93",
+   "order": 10,
+   "small": "ⲓ",
+   "capital": "Ⲓ",
+   "codepoint_small": "U+2C93",
+   "codepoint_capital": "U+2C92",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER IAUDA",
+   "name_draft": "Iauda",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C95",
+   "order": 11,
+   "small": "ⲕ",
+   "capital": "Ⲕ",
+   "codepoint_small": "U+2C95",
+   "codepoint_capital": "U+2C94",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER KAPA",
+   "name_draft": "Kapa",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C97",
+   "order": 12,
+   "small": "ⲗ",
+   "capital": "Ⲗ",
+   "codepoint_small": "U+2C97",
+   "codepoint_capital": "U+2C96",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER LAULA",
+   "name_draft": "Laula",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C99",
+   "order": 13,
+   "small": "ⲙ",
+   "capital": "Ⲙ",
+   "codepoint_small": "U+2C99",
+   "codepoint_capital": "U+2C98",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER MI",
+   "name_draft": "Mi",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C9B",
+   "order": 14,
+   "small": "ⲛ",
+   "capital": "Ⲛ",
+   "codepoint_small": "U+2C9B",
+   "codepoint_capital": "U+2C9A",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER NI",
+   "name_draft": "Ni",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C9D",
+   "order": 15,
+   "small": "ⲝ",
+   "capital": "Ⲝ",
+   "codepoint_small": "U+2C9D",
+   "codepoint_capital": "U+2C9C",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER KSI",
+   "name_draft": "Ksi",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2C9F",
+   "order": 16,
+   "small": "ⲟ",
+   "capital": "Ⲟ",
+   "codepoint_small": "U+2C9F",
+   "codepoint_capital": "U+2C9E",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER O",
+   "name_draft": "O",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CA1",
+   "order": 17,
+   "small": "ⲡ",
+   "capital": "Ⲡ",
+   "codepoint_small": "U+2CA1",
+   "codepoint_capital": "U+2CA0",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER PI",
+   "name_draft": "Pi",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CA3",
+   "order": 18,
+   "small": "ⲣ",
+   "capital": "Ⲣ",
+   "codepoint_small": "U+2CA3",
+   "codepoint_capital": "U+2CA2",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER RO",
+   "name_draft": "Ro",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CA5",
+   "order": 19,
+   "small": "ⲥ",
+   "capital": "Ⲥ",
+   "codepoint_small": "U+2CA5",
+   "codepoint_capital": "U+2CA4",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER SIMA",
+   "name_draft": "Sima",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CA7",
+   "order": 20,
+   "small": "ⲧ",
+   "capital": "Ⲧ",
+   "codepoint_small": "U+2CA7",
+   "codepoint_capital": "U+2CA6",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER TAU",
+   "name_draft": "Tau",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CA9",
+   "order": 21,
+   "small": "ⲩ",
+   "capital": "Ⲩ",
+   "codepoint_small": "U+2CA9",
+   "codepoint_capital": "U+2CA8",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER UA",
+   "name_draft": "Ua",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CAB",
+   "order": 22,
+   "small": "ⲫ",
+   "capital": "Ⲫ",
+   "codepoint_small": "U+2CAB",
+   "codepoint_capital": "U+2CAA",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER FI",
+   "name_draft": "Fi",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CAD",
+   "order": 23,
+   "small": "ⲭ",
+   "capital": "Ⲭ",
+   "codepoint_small": "U+2CAD",
+   "codepoint_capital": "U+2CAC",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER KHI",
+   "name_draft": "Khi",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CAF",
+   "order": 24,
+   "small": "ⲯ",
+   "capital": "Ⲯ",
+   "codepoint_small": "U+2CAF",
+   "codepoint_capital": "U+2CAE",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER PSI",
+   "name_draft": "Psi",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:2CB1",
+   "order": 25,
+   "small": "ⲱ",
+   "capital": "Ⲱ",
+   "codepoint_small": "U+2CB1",
+   "codepoint_capital": "U+2CB0",
+   "block": "coptic",
+   "origin": "greek",
+   "unicode_name": "COPTIC SMALL LETTER OOU",
+   "name_draft": "Oou",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:03E3",
+   "order": 26,
+   "small": "ϣ",
+   "capital": "Ϣ",
+   "codepoint_small": "U+03E3",
+   "codepoint_capital": "U+03E2",
+   "block": "greek-and-coptic",
+   "origin": "demotic",
+   "unicode_name": "COPTIC SMALL LETTER SHEI",
+   "name_draft": "Shei",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:03E5",
+   "order": 27,
+   "small": "ϥ",
+   "capital": "Ϥ",
+   "codepoint_small": "U+03E5",
+   "codepoint_capital": "U+03E4",
+   "block": "greek-and-coptic",
+   "origin": "demotic",
+   "unicode_name": "COPTIC SMALL LETTER FEI",
+   "name_draft": "Fei",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:03E7",
+   "order": 28,
+   "small": "ϧ",
+   "capital": "Ϧ",
+   "codepoint_small": "U+03E7",
+   "codepoint_capital": "U+03E6",
+   "block": "greek-and-coptic",
+   "origin": "demotic",
+   "unicode_name": "COPTIC SMALL LETTER KHEI",
+   "name_draft": "Khei",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:03E9",
+   "order": 29,
+   "small": "ϩ",
+   "capital": "Ϩ",
+   "codepoint_small": "U+03E9",
+   "codepoint_capital": "U+03E8",
+   "block": "greek-and-coptic",
+   "origin": "demotic",
+   "unicode_name": "COPTIC SMALL LETTER HORI",
+   "name_draft": "Hori",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:03EB",
+   "order": 30,
+   "small": "ϫ",
+   "capital": "Ϫ",
+   "codepoint_small": "U+03EB",
+   "codepoint_capital": "U+03EA",
+   "block": "greek-and-coptic",
+   "origin": "demotic",
+   "unicode_name": "COPTIC SMALL LETTER GANGIA",
+   "name_draft": "Gangia",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:03ED",
+   "order": 31,
+   "small": "ϭ",
+   "capital": "Ϭ",
+   "codepoint_small": "U+03ED",
+   "codepoint_capital": "U+03EC",
+   "block": "greek-and-coptic",
+   "origin": "demotic",
+   "unicode_name": "COPTIC SMALL LETTER SHIMA",
+   "name_draft": "Shima",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  },
+  {
+   "id": "letter:03EF",
+   "order": 32,
+   "small": "ϯ",
+   "capital": "Ϯ",
+   "codepoint_small": "U+03EF",
+   "codepoint_capital": "U+03EE",
+   "block": "greek-and-coptic",
+   "origin": "demotic",
+   "unicode_name": "COPTIC SMALL LETTER DEI",
+   "name_draft": "Dei",
+   "name_source_id": "src-unicode-ucd",
+   "sound": {
+    "greco_bohairic": "TODO-SOURCE",
+    "source_id": null
+   },
+   "source_id": "src-unicode-ucd",
+   "review_status": "draft"
+  }
+ ]
+}

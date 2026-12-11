@@ -1,0 +1,112 @@
+{
+ "track": "foundations",
+ "units": [
+  {
+   "id": "foundations-1",
+   "number": 1,
+   "title": "Letters, part one",
+   "letters": [
+    "letter:2C81",
+    "letter:2C83",
+    "letter:2C85",
+    "letter:2C87",
+    "letter:2C89",
+    "letter:2C8B",
+    "letter:2C8D",
+    "letter:2C8F",
+    "letter:2C91",
+    "letter:2C93",
+    "letter:2C95",
+    "letter:2C97"
+   ],
+   "review_status": "draft",
+   "note": "Placeholder grouping in alphabet order. BRIEF.md section 6 asks for the letters that look and sound like Greek or English letters first; the teacher reviewer sets the final grouping.",
+   "kind": "letters",
+   "items": []
+  },
+  {
+   "id": "foundations-2",
+   "number": 2,
+   "title": "Letters, part two",
+   "letters": [
+    "letter:2C99",
+    "letter:2C9B",
+    "letter:2C9D",
+    "letter:2C9F",
+    "letter:2CA1",
+    "letter:2CA3",
+    "letter:2CA5",
+    "letter:2CA7",
+    "letter:2CA9",
+    "letter:2CAB",
+    "letter:2CAD",
+    "letter:2CAF",
+    "letter:2CB1"
+   ],
+   "review_status": "draft",
+   "note": "Placeholder grouping in alphabet order.",
+   "kind": "letters",
+   "items": []
+  },
+  {
+   "id": "foundations-3",
+   "number": 3,
+   "title": "The seven Demotic letters",
+   "letters": [
+    "letter:03E3",
+    "letter:03E5",
+    "letter:03E7",
+    "letter:03E9",
+    "letter:03EB",
+    "letter:03ED",
+    "letter:03EF"
+   ],
+   "review_status": "draft",
+   "note": "The seven letters from U+03E2 to U+03EF.",
+   "kind": "letters",
+   "items": []
+  },
+  {
+   "id": "foundations-4",
+   "number": 4,
+   "title": "The jinkim and overlines",
+   "letters": [],
+   "review_status": "draft",
+   "note": "Draft selection: the most frequent written words that carry a jinkim or an overline in the Scriptorium Bohairic texts. How the jinkim changes reading waits for the pronunciation reviewer.",
+   "kind": "marks",
+   "items": []
+  },
+  {
+   "id": "foundations-5",
+   "number": 5,
+   "title": "Reading whole words",
+   "letters": [],
+   "review_status": "draft",
+   "note": "Draft selection: the most frequent Bohairic content words that have an English meaning in Coptic Dictionary Online. The teacher reviewer chooses the final list and order.",
+   "kind": "words",
+   "items": []
+  }
+ ],
+ "tracks": [
+  {
+   "id": "liturgy",
+   "title": "Liturgy",
+   "note": "TODO-SOURCE: waits for Gabriel's reviewed Divine Liturgy edition."
+  },
+  {
+   "id": "hymns",
+   "title": "Hymns",
+   "note": "Texts from tasbeha.org (St. Mark Coptic Orthodox Church, Jersey City), all waiting for review."
+  },
+  {
+   "id": "reading",
+   "title": "Reading",
+   "note": "Phase 5."
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "note": "Phase 5."
+  }
+ ]
+}

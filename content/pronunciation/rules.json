@@ -1,0 +1,6 @@
+{
+  "system": "greco_bohairic",
+  "note": "Rules are added only when the pronunciation reviewer supplies them (BRIEF.md 5.1, DECISIONS.md D-18). Each rule needs a source_id and review_status. Empty on purpose.",
+  "rules": [],
+  "exceptions": []
+}

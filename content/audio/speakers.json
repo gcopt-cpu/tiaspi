@@ -1,0 +1,13 @@
+{
+ "note": "Every person whose voice is in Tiaspi. A clip reaches learners only when its speaker's consent status is \"signed\", the consent document is filed in permissions/, and the clip is approved (BRIEF 5.3, rules 5 and 7).",
+ "speakers": [
+  {
+   "id": "spk-archive-1",
+   "credit": "TODO: the name exactly as the rights holders want it shown",
+   "role": "Deacon, archive recordings",
+   "consent": { "status": "pending", "document": "", "date": "", "scope": "" },
+   "license": "TODO: written permission from the rights holders",
+   "origin": "archive"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "tiaspi-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "content": "tsx scripts/build-content.ts",
+    "validate": "tsx scripts/validate-content.ts",
+    "dev": "npm run content && next dev",
+    "build": "npm run content && npm run validate && next build && node scripts/generate-sw.mjs",
+    "build:learner": "TIASPI_PREVIEW=0 npm run build",
+    "serve": "node scripts/serve.mjs",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "lint": "eslint",
+    "ingest": "python3 -I scripts/ingest_cdo.py \"$CDO_XML\" content/lexicon/cdo-bohairic.json && python3 -I scripts/ingest_scriptorium.py \"$SCRIPTORIUM_DIR\" content/corpus && python3 -I scripts/build_letters.py content/letters.json",
+    "audio": "tsx scripts/process-audio.ts",
+    "liturgy:import": "tsx scripts/import-liturgy.ts",
+    "studio": "npm run audio && npm run build && node scripts/serve.mjs out --studio"
+  },
+  "dependencies": {
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ts-fsrs": "^5.4.2"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource/gentium-plus": "^5.3.1",
+    "@fontsource/literata": "^5.3.1",
+    "@fontsource/noto-sans-coptic": "^5.3.1",
+    "@fontsource/source-sans-3": "^5.3.2",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}
