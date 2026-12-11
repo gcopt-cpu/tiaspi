@@ -48,3 +48,23 @@ test("greetings lesson asks for a reply", async ({ page }, info) => {
   }
   expect(found).toBe(true);
 });
+
+test("section review: write it in Coptic and translate it", async ({ page }, info) => {
+  await page.goto("/");
+  await expect(page.getByRole("link", { name: "Review this section" }).first()).toBeVisible();
+  await page.goto("/lesson/conversation-review-2/?n=0");
+  await expect(page.getByRole("progressbar", { name: "Lesson progress" })).toBeVisible();
+  const seen = new Set<string>();
+  for (let n = 0; n < 60; n++) {
+    for (const [label, name] of [["Write this in Coptic", "type"], ["Translate this into English", "translate"]] as const) {
+      if (!seen.has(name) && (await page.getByText(label, { exact: true }).isVisible())) {
+        seen.add(name);
+        await shot(page, `conversation-${name}`, info.project.name);
+        await axe(page);
+      }
+    }
+    if (!(await step(page))) break;
+  }
+  expect([...seen].sort()).toEqual(["translate", "type"]);
+  await expect(page.getByText(/You finished/)).toBeVisible();
+});

@@ -4,7 +4,7 @@ import { useLiveQuery } from "dexie-react-hooks";
 import { useBundle } from "@/lib/content";
 import { db, streakState, today } from "@/lib/db";
 import { fromStored, isDue } from "@/lib/srs";
-import { convLessonCount, lessonCount } from "@/lib/lesson";
+import { convLessonCount, convSections, lessonCount } from "@/lib/lesson";
 import { useSettings } from "@/lib/settings";
 import { Initial } from "@/components/Initial";
 import { Ornament } from "@/components/Ornament";
@@ -83,8 +83,8 @@ export default function PathPage() {
         {bundle.conversation.units.length === 0 ? (
           <p className="label mt-3">In preparation. Waiting for reviewed content.</p>
         ) : (
-          [...new Set(bundle.conversation.units.map((u) => u.section))].map((section) => (
-            <div key={section} className="mt-4">
+          convSections(bundle).map(({ id: reviewId, title: section, units: secUnits }) => (
+            <div key={reviewId} className="mt-4">
               {section && <h3 className="label">{section}</h3>}
               <ol className="units">
                 {bundle.conversation.units
@@ -128,6 +128,23 @@ export default function PathPage() {
                     );
                   })}
               </ol>
+              {(() => {
+                const ready = secUnits.every((u) => unitDone(u.id, convLessonCount(u)));
+                return (
+                  <p className="mt-3 flex flex-wrap items-center gap-3">
+                    {ready || settings.preview ? (
+                      <Link href={`/lesson/${reviewId}/?n=0`} className="btn no-underline">
+                        Review this section{done.has(`${reviewId}#0`) && <span aria-label="finished"> ✓</span>}
+                      </Link>
+                    ) : (
+                      <span className="btn opacity-50" aria-disabled="true">
+                        Review this section
+                      </span>
+                    )}
+                    <span className="label">Opens when every unit above is finished.</span>
+                  </p>
+                );
+              })()}
             </div>
           ))
         )}

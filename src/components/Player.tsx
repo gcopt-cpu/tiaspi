@@ -108,7 +108,7 @@ export function Player({ plan, bundle, title, nextHref }: { plan: LessonPlan; bu
         <ExerciseView key={ex.id} ex={ex} given={given} setGiven={setGiven} checked={checked} bundle={bundle} names={names} />
       </section>
 
-      {checked && !isIntro && <Feedback ex={ex} correct={phase.correct} bundle={bundle} />}
+      {checked && !isIntro && <Feedback ex={ex} correct={phase.correct} bundle={bundle} given={given} />}
 
       <div className="answer-bar fixed inset-x-0 bottom-0 border-t border-rule bg-paper px-5 py-3">
         <div className="mx-auto flex max-w-[var(--measure)] justify-end">
@@ -376,6 +376,25 @@ function ExerciseView({ ex, given, setGiven, checked, bundle, names }: { ex: Exe
           <Options options={ex.options} given={given} setGiven={setGiven} checked={checked} result={result} coptic labelOf={(o) => spokenLabel(o, letters)} />
         </div>
       );
+    case "conv-type": {
+      const val = typeof given === "string" ? given : "";
+      return (
+        <div>
+          <p className="label">Write this in Coptic</p>
+          <p className="mt-2 text-2xl">{ex.item.en}</p>
+          <output lang="cop" className="cop-lesson mt-3 block min-h-[1.6em] border-b-2 border-ink px-2" aria-label="Your answer">
+            {val}
+          </output>
+          {!checked && (
+            <div className="mt-4">
+              <Keyboard onKey={(k) => setGiven(insertAt(val, k))} names={names} />
+            </div>
+          )}
+        </div>
+      );
+    }
+    case "conv-translate":
+      return <BuildSentence prompt={ex.item.text} promptCoptic bank={ex.bank} answer={ex.answer} given={typeof given === "string" ? given : ""} setGiven={setGiven} checked={checked} letters={letters} />;
     case "letter-name":
       return (
         <div>
@@ -561,35 +580,44 @@ function ConvReading({ item }: { item: ConvItem }) {
   ) : null;
 }
 
-function BuildSentence({ prompt, bank, answer, given, setGiven, checked, letters }: { prompt: string; bank: string[]; answer: string; given: string; setGiven: (g: Given) => void; checked: boolean; letters: LetterItem[] }) {
+function BuildSentence({ prompt, bank, answer, given, setGiven, checked, letters, promptCoptic = false }: { prompt: string; bank: string[]; answer: string; given: string; setGiven: (g: Given) => void; checked: boolean; letters: LetterItem[]; promptCoptic?: boolean }) {
+  const tilesCoptic = !promptCoptic;
   const [used, setUsed] = useState<number[]>([]);
   const words = answer.split(" ").length;
   const update = (u: number[]) => {
     setUsed(u);
     setGiven(u.length >= words ? u.map((k) => bank[k]).join(" ") : "");
   };
-  const ex = { bank, answer, sentence: { translation_en: prompt } };
+  const tile = (g: string) => (tilesCoptic ? <span lang="cop">{g}</span> : g);
+  const tileClass = `choice px-3 ${tilesCoptic ? "cop-lesson" : "text-lg"}`;
+  const label = (g: string) => (tilesCoptic ? spokenLabel(g, letters) : g);
   return (
     <div>
-      <p className="label">Put the words in order</p>
-      <p className="mt-2 text-xl italic">{ex.sentence.translation_en}</p>
+      <p className="label">{promptCoptic ? "Translate this into English" : "Put the words in order"}</p>
+      {promptCoptic ? (
+        <p lang="cop" className="cop-lesson mt-2" aria-label={spokenLabel(prompt, letters)}>
+          {prompt}
+        </p>
+      ) : (
+        <p className="mt-2 text-xl italic">{prompt}</p>
+      )}
       <div className="mt-4 flex min-h-[4.5rem] flex-wrap gap-2 border-b-2 border-ink pb-2" role="group" aria-label="Your sentence">
         {used.map((k) => (
-          <button key={k} type="button" className="choice cop-lesson px-3" disabled={checked} onClick={() => update(used.filter((x) => x !== k))} aria-label={`Remove ${spokenLabel(ex.bank[k], letters)}`}>
-            <span lang="cop">{ex.bank[k]}</span>
+          <button key={k} type="button" className={tileClass} disabled={checked} onClick={() => update(used.filter((x) => x !== k))} aria-label={`Remove ${label(bank[k])}`}>
+            {tile(bank[k])}
           </button>
         ))}
       </div>
       <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Word bank">
-        {ex.bank.map((g, k) => (
-          <button key={k} type="button" className="choice cop-lesson px-3" disabled={checked || used.includes(k)} onClick={() => update([...used, k])} aria-label={spokenLabel(g, letters)}>
-            <span lang="cop">{g}</span>
+        {bank.map((g, k) => (
+          <button key={k} type="button" className={tileClass} disabled={checked || used.includes(k)} onClick={() => update([...used, k])} aria-label={label(g)}>
+            {tile(g)}
           </button>
         ))}
       </div>
-      {checked && given !== ex.answer && (
-        <p lang="cop" className="mt-3 text-2xl" aria-label={`Correct order: ${spokenLabel(ex.answer, letters)}`}>
-          {ex.answer}
+      {checked && given !== answer && !promptCoptic && (
+        <p lang="cop" className="mt-3 text-2xl" aria-label={`Correct order: ${spokenLabel(answer, letters)}`}>
+          {answer}
         </p>
       )}
     </div>
@@ -629,7 +657,7 @@ function Options({
   );
 }
 
-function Feedback({ ex, correct, bundle }: { ex: Exercise; correct: boolean; bundle: Bundle }) {
+function Feedback({ ex, correct, bundle, given }: { ex: Exercise; correct: boolean; bundle: Bundle; given?: Given }) {
   const src = (id: string) => (id.startsWith("reviewer:") ? `reviewer ${id.slice(9)}` : bundle.sources.find((s) => s.id === id)?.short_credit ?? id);
   const letters = bundle.letters;
   let body: React.ReactNode = null;
@@ -657,7 +685,7 @@ function Feedback({ ex, correct, bundle }: { ex: Exercise; correct: boolean; bun
     );
     credit = `word from ${src(ex.word.source_id)}; meaning from ${src("src-cdo")}`;
     if (ex.kind === "fill-gap") credit += `; sentence: ${ex.sentence.credit}, text ${ex.sentence.text_source}`;
-  } else if (ex.kind === "conv-meaning" || ex.kind === "conv-pick" || ex.kind === "conv-build") {
+  } else if (ex.kind === "conv-meaning" || ex.kind === "conv-pick" || ex.kind === "conv-build" || ex.kind === "conv-type" || ex.kind === "conv-translate") {
     body = (
       <>
         <p className="mt-1">
@@ -667,6 +695,9 @@ function Feedback({ ex, correct, bundle }: { ex: Exercise; correct: boolean; bun
           : {ex.item.en}
         </p>
         <ConvReading item={ex.item} />
+        {ex.kind === "conv-type" && correct && typeof given === "string" && given.normalize("NFC") !== ex.answer && (
+          <p className="mt-1">Your letters are right. Copy the capitals and marks as shown here.</p>
+        )}
       </>
     );
     credit = `${src(ex.item.source_id)}, Learn Coptic lesson ${ex.item.lesson}`;

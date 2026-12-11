@@ -4,7 +4,7 @@
  * (Coptic Scriptorium), meanings (Coptic Dictionary Online). Distractors follow fixed rules, never chance.
  */
 import type { AudioClip, Bundle, ConvItem, ConvUnit, DictEntry, LetterItem, LiturgyLine, LiturgyUnit, MarkWord, SentenceItem, UnitItem, WordItem } from "./content-types";
-import { graphemes } from "./coptic";
+import { graphemes, searchKey } from "./coptic";
 
 export const LETTERS_PER_LESSON = 4;
 export const ITEMS_PER_LESSON = 6;
@@ -38,6 +38,8 @@ export type Exercise = Base &
     | { kind: "conv-pick"; item: ConvItem; options: string[]; answer: string }
     | { kind: "conv-build"; item: ConvItem; bank: string[]; answer: string }
     | { kind: "conv-reply"; prompt: ConvItem; reply: ConvItem; why: string; options: string[]; answer: string }
+    | { kind: "conv-type"; item: ConvItem; answer: string }
+    | { kind: "conv-translate"; item: ConvItem; bank: string[]; answer: string }
   );
 export type ExerciseKind = Exercise["kind"];
 /** Shown with Continue and never graded: introductions, and speaking, which Tiaspi does not score (BRIEF 5.4). */
@@ -291,6 +293,27 @@ const convMeaning = (c: ConvItem, pool: ConvItem[], r: () => number, prefix = ""
   const d = convDistractors(c, pool);
   return d.length < 2 ? null : { kind: "conv-meaning", id: `${prefix}cm:${c.id}`, itemId: c.id, item: c, answer: c.en, options: shuffle([c, ...d], r).map((x) => x.en) };
 };
+
+/** English meaning without the source's notes in brackets, for translation tiles: "Thank you. (to a man)" gives "Thank you." */
+export function plainMeaning(en: string): string {
+  return en.replace(/\s*\([^)]*\)/g, "").replace(/\s+/g, " ").trim();
+}
+const tileWords = (en: string) => plainMeaning(en).split(" ").map((w) => w.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, "")).filter(Boolean);
+const tilesKey = (s: string) => tileWords(s).map((w) => w.toLowerCase()).join(" ");
+/** Short enough to type on the on-screen keyboard: at most three words and fourteen letters. */
+const typable = (c: ConvItem) => c.text.split(" ").length <= 3 && graphemes(c.text.replace(/ /g, "")).length <= 14;
+function convType(c: ConvItem, prefix = ""): Exercise {
+  return { kind: "conv-type", id: `${prefix}ty:${c.id}`, itemId: c.id, item: c, answer: c.text };
+}
+/** Coptic to English with word tiles: the meaning's own words plus up to three words from nearby meanings. */
+function convTranslate(c: ConvItem, all: ConvItem[], r: () => number, prefix = ""): Exercise | null {
+  const words = tileWords(c.en);
+  if (c.kind !== "phrase" || words.length < 2 || words.length > 8 || new Set(words.map((w) => w.toLowerCase())).size !== words.length) return null;
+  const lower = new Set(words.map((w) => w.toLowerCase()));
+  const extra = uniqBy(convDistractors(c, all, 8, false).flatMap((x) => tileWords(x.en)).filter((w) => !lower.has(w.toLowerCase())).map((w) => ({ w })), (x) => x.w.toLowerCase()).slice(0, 3).map((x) => x.w);
+  return { kind: "conv-translate", id: `${prefix}tr:${c.id}`, itemId: c.id, item: c, answer: words.join(" "), bank: shuffle([...words, ...extra], r) };
+}
+
 export function buildConversationLesson(bundle: Bundle, unitId: string, index: number, dueIds: string[] = []): LessonPlan | null {
   const conv = bundle.conversation;
   const unit = conv?.units.find((u) => u.id === unitId);
@@ -327,6 +350,12 @@ export function buildConversationLesson(bundle: Bundle, unitId: string, index: n
       practice.push({ kind: "conv-build", id: `cb:${c.id}`, itemId: c.id, item: c, answer: c.text, bank: shuffle([...words, ...extra], r) });
     }
   }
+  // Duolingo's two translation directions: write it in Coptic (two per lesson) and translate it into English
+  for (const c of fresh.filter(typable).slice(-2)) practice.push(convType(c));
+  for (const c of fresh) {
+    const t = convTranslate(c, all, r);
+    if (t) practice.push(t);
+  }
   const freshIds = new Set(fresh.map((c) => c.id));
   const lessonReplies = conv.replies.filter((x) => (freshIds.has(x.prompt_id) || freshIds.has(x.reply_id)) && met.has(x.prompt_id) && met.has(x.reply_id));
   for (const rp of lessonReplies.slice(0, CONV_REPLIES_PER_LESSON)) {
@@ -351,6 +380,47 @@ export function buildConversationLesson(bundle: Bundle, unitId: string, index: n
     return clip ? [{ kind: "read-aloud" as const, id: `ra:${c.id}`, itemId: c.id, clip, text: c.text }] : [];
   });
   return { unitId, index: i, count, newItems: fresh.map((c) => c.id), exercises: [...intro, ...shuffle(practice, r), ...speaking], summary: fresh.filter((c) => c.kind === "phrase").map((c) => c.text) };
+}
+
+// ---------- section review: a checkpoint at the end of each tasbeha.org unit ----------
+export const REVIEW_ITEMS = 12;
+export function convSections(bundle: Bundle): { id: string; title: string; units: ConvUnit[] }[] {
+  const out: { id: string; title: string; units: ConvUnit[] }[] = [];
+  for (const u of bundle.conversation?.units ?? []) {
+    let s = out.find((x) => x.title === u.section);
+    if (!s) out.push((s = { id: `conversation-review-${out.length + 1}`, title: u.section, units: [] }));
+    s.units.push(u);
+  }
+  return out;
+}
+export function buildConversationReview(bundle: Bundle, reviewId: string, dueIds: string[] = []): LessonPlan | null {
+  const conv = bundle.conversation;
+  const sec = convSections(bundle).find((s) => s.id === reviewId);
+  if (!conv || !sec) return null;
+  const r = rng(hash(reviewId));
+  const byId = new Map(conv.items.map((c) => [c.id, c]));
+  const items = uniqBy(sec.units.flatMap((u) => u.item_ids).map((id) => byId.get(id)).filter((c): c is ConvItem => !!c), (c) => c.text);
+  if (items.length === 0) return null;
+  // due items first, then phrases spread evenly through the section, then words
+  const due = items.filter((c) => dueIds.includes(c.id));
+  const spread = (xs: ConvItem[], n: number) => (xs.length <= n ? xs : Array.from({ length: n }, (_, k) => xs[Math.floor((k * xs.length) / n)]));
+  const picked = uniqBy([...due, ...spread(items.filter((c) => c.kind === "phrase"), REVIEW_ITEMS / 2), ...spread(items.filter((c) => c.kind === "word"), REVIEW_ITEMS)], (c) => c.id).slice(0, REVIEW_ITEMS);
+  const ex: Exercise[] = [];
+  picked.forEach((c, k) => {
+    const e = k % 3 === 0 && typable(c) ? convType(c, "rv-") : k % 3 === 1 ? convTranslate(c, items, r, "rv-") : null;
+    if (e) return void ex.push(e);
+    const m = convMeaning(c, items, r, "rv-");
+    if (m) ex.push(m);
+  });
+  const ids = new Set(items.map((c) => c.id));
+  for (const rp of conv.replies.filter((x) => ids.has(x.prompt_id) && ids.has(x.reply_id)).slice(0, 3)) {
+    const prompt = byId.get(rp.prompt_id)!;
+    const reply = byId.get(rp.reply_id)!;
+    const good = new Set(conv.replies.filter((x) => x.prompt_id === prompt.id).map((x) => byId.get(x.reply_id)?.text));
+    const d = convDistractors(reply, [reply, ...items.filter((c) => c.kind === "phrase" && !good.has(c.text) && c.text !== prompt.text && c.en !== prompt.en)], 2);
+    if (d.length === 2) ex.push({ kind: "conv-reply", id: `rv-cr:${rp.id}`, itemId: rp.id, prompt, reply, why: rp.why, answer: reply.text, options: shuffle([reply, ...d], r).map((x) => x.text) });
+  }
+  return { unitId: reviewId, index: 0, count: 1, newItems: [], exercises: shuffle(ex, r), summary: [] };
 }
 
 export function buildPractice(bundle: Bundle, dueIds: string[], saved: DictEntry[], now = new Date()): LessonPlan | null {
@@ -414,6 +484,11 @@ export function checkAnswer(ex: Exercise, given: string | number[]): boolean {
       return (given as string).normalize("NFC").trim().toLowerCase() === ex.answer;
     case "match-pairs":
       return given === "all";
+    case "conv-type":
+      // case, jinkim and overlines are not marked wrong here; feedback shows the exact spelling (DECISIONS D-52)
+      return typeof given === "string" && searchKey(given) !== "" && searchKey(given) === searchKey(ex.answer);
+    case "conv-translate":
+      return typeof given === "string" && tilesKey(given) === tilesKey(ex.answer);
     default:
       return given === ex.answer;
   }

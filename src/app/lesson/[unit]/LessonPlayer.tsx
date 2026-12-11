@@ -4,7 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useBundle } from "@/lib/content";
 import { db } from "@/lib/db";
-import { buildConversationLesson, buildLesson, buildLiturgyLesson, type LessonPlan } from "@/lib/lesson";
+import { buildConversationLesson, buildConversationReview, convSections, buildLesson, buildLiturgyLesson, type LessonPlan } from "@/lib/lesson";
 import { fromStored, isDue } from "@/lib/srs";
 import { Player } from "@/components/Player";
 
@@ -23,7 +23,9 @@ export function LessonPlayer({ unitId }: { unitId: string }) {
         const due = rows.filter((r) => isDue(fromStored(r.card))).map((r) => r.itemId);
         const plan = unitId.startsWith("liturgy-")
           ? buildLiturgyLesson(bundle, unitId, n)
-          : unitId.startsWith("conversation-")
+          : unitId.startsWith("conversation-review-")
+            ? buildConversationReview(bundle, unitId, due)
+            : unitId.startsWith("conversation-")
             ? buildConversationLesson(bundle, unitId, n, due)
             : buildLesson(bundle, unitId, n, due);
         if (live) setState({ key, plan });
@@ -45,7 +47,7 @@ export function LessonPlayer({ unitId }: { unitId: string }) {
       </div>
     );
   }
-  const unit = bundle.units.find((u) => u.id === unitId) ?? bundle.liturgy.units.find((u) => u.id === unitId) ?? bundle.conversation.units.find((u) => u.id === unitId)!;
+  const unit = bundle.units.find((u) => u.id === unitId) ?? bundle.liturgy.units.find((u) => u.id === unitId) ?? bundle.conversation.units.find((u) => u.id === unitId) ?? { title: `Review: ${convSections(bundle).find((x) => x.id === unitId)?.title ?? "Conversation"}` };
   return (
     <Player
       key={key}
